@@ -1,0 +1,55 @@
+{
+  "appName": "VmShellPDF",
+  "version": "1.0",
+  "bundleIdentifier": "com.vmshell.vmshellpdf",
+  "teamId": "K3D46J3PCK",
+  "formats": [
+    "doc",
+    "docx",
+    "xls",
+    "xlsx",
+    "ppt",
+    "pptx",
+    "txt",
+    "pdf",
+    "odt",
+    "ods",
+    "odp",
+    "csv",
+    "rtf"
+  ],
+  "nativeLibraries": [
+    "PDFKit",
+    "Vision",
+    "CoreText",
+    "UIKit",
+    "SwiftUI",
+    "Foundation",
+    "UniformTypeIdentifiers",
+    "ZIPFoundation"
+  ],
+  "nativeFeatures": [
+    "PDF text extraction",
+    "PDF rendering and flattening",
+    "PDF merge",
+    "PDF raster compression presets",
+    "Vision OCR searchable PDF",
+    "Chinese and English OCR recognition",
+    "Watermark header footer page numbers",
+    "Bates numbering",
+    "Irreversible flattened redaction",
+    "PDF table text extraction to CSV",
+    "Document text diff reports",
+    "Office OpenXML read and write",
+    "OpenDocument read and write",
+    "Legacy Office compatible export",
+    "iCloud Drive output",
+    "Share sheet export",
+    "System language and theme following"
+  ],
+  "privacy": {
+    "defaultMode": "local",
+    "networkConversion": false,
+    "silentUpload": false
+  }
+}

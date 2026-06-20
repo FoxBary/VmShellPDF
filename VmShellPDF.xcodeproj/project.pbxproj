@@ -1,0 +1,1970 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		005191682E01A4C4CD75DFF6 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1BD3E2BC96A4322C5E2106D /* Localization.swift */; };
+		0051A55E2E01A4C4CD75DFF6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0051A55D2E01A4C4CD75DFF6 /* Assets.xcassets */; };
+		00A2316F4956E9BFE632DA72 /* Pl_PNGFilter.cc in Sources */ = {isa = PBXBuildFile; fileRef = 46547EFF3F5E055305BBB454 /* Pl_PNGFilter.cc */; };
+		01CFB5AD8EA1959BCDF2A128 /* Pl_MD5.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 53B369CF6A48FAE1CE6882ED /* Pl_MD5.hh */; };
+		021A0BC1E4F98E702B348114 /* SwiftDocX in Frameworks */ = {isa = PBXBuildFile; productRef = 57A03BABAAE2F4381A7D3DF7 /* SwiftDocX */; };
+		0262CA444A0E287AFBA43C26 /* QPDFAnnotationObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = E4FBA87A5EC48E243EB3D52F /* QPDFAnnotationObjectHelper.hh */; };
+		02BC50397F54A06A38E6062B /* Pl_Buffer.cc in Sources */ = {isa = PBXBuildFile; fileRef = 27DC25715CCC21CDC22850C8 /* Pl_Buffer.cc */; };
+		02D671052F0E91DF29615DF7 /* IOSNativeConversionSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C07928B709EF024DE3503B2 /* IOSNativeConversionSmokeTests.swift */; };
+		02FD920DF7285201D7D43FD2 /* auto_job_c_set_page_labels.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 88EE756866A18CF95FE18E2E /* auto_job_c_set_page_labels.hh */; };
+		037E6D664AA4C83D55809100 /* BitStream.cc in Sources */ = {isa = PBXBuildFile; fileRef = 25D738FAEEB1C446CD70FA2F /* BitStream.cc */; };
+		04817D47B68A6411ED8653BB /* rijndael.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = AD5FD96E3C60C6955FD0627F /* rijndael.h */; };
+		0811E918E0F01C7827D683A2 /* QPDFArgParser.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A62AD05162D4B80AD9059DFC /* QPDFArgParser.hh */; };
+		090389AB69B27EB3647F8A4E /* NNTree.cc in Sources */ = {isa = PBXBuildFile; fileRef = 72F85FFD176742604980C736 /* NNTree.cc */; };
+		0CE6757D5CBEC7DAA108F925 /* Pl_Concatenate.cc in Sources */ = {isa = PBXBuildFile; fileRef = F7A2215A8A71E3C265FB1E48 /* Pl_Concatenate.cc */; };
+		0D5317B6C27C0F757B2BE682 /* AES_PDF_native.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9A9C147E45C8B80E82C70B60 /* AES_PDF_native.hh */; };
+		1015E8F6B78153E3A7307897 /* DocumentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BDD9ECC205FA5AA36845041 /* DocumentStore.swift */; };
+		105975755133578054BBC32C /* VmShellPDFiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6818CC76D8AEE8799959514 /* VmShellPDFiOSApp.swift */; };
+		14C40A2B5222EB186AA864E6 /* SF_RunLengthDecode.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 50762E488E4E08A2EFF1570B /* SF_RunLengthDecode.hh */; };
+		15E5EDF047E40CD559307183 /* QPDFCryptoProvider.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B5D4522C17CC8C3806F465D8 /* QPDFCryptoProvider.hh */; };
+		1610EF6FD5AA74EA7086C805 /* Pl_StdioFile.cc in Sources */ = {isa = PBXBuildFile; fileRef = C96BF2820C75A7B8E3978F52 /* Pl_StdioFile.cc */; };
+		16B6636334235120D6A42247 /* Buffer.cc in Sources */ = {isa = PBXBuildFile; fileRef = ABD8C104BAF694D3A8B371D5 /* Buffer.cc */; };
+		1818A5FBF56D65BD2E00C0C6 /* QPDFEFStreamObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 216D5EE08DC3FF69CCD1C4A6 /* QPDFEFStreamObjectHelper.hh */; };
+		1A393ED85FB2C17597741D60 /* auto_job_decl.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = FE8C0C14D705272D7F39EDC1 /* auto_job_decl.hh */; };
+		1BCF5FAA7699B269291E6528 /* QPDFJob_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 838F1A8929041F7A8DBFB4A4 /* QPDFJob_private.hh */; };
+		1DD103A276270667B601AD2A /* MD5.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9EC15B85203810755C566D43 /* MD5.hh */; };
+		21387F810120B79D794095F6 /* StorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3810FFE2826462E06ABB3B /* StorageManager.swift */; };
+		21A89B8C2E8B5F10476419B9 /* BufferInputSource.cc in Sources */ = {isa = PBXBuildFile; fileRef = C3D3B58BC0EE8E6368B682C1 /* BufferInputSource.cc */; };
+		2239C70B44E03362DD221C5C /* MD5.cc in Sources */ = {isa = PBXBuildFile; fileRef = AC8190763877F34718FFCCA0 /* MD5.cc */; };
+		232F17935FD6439C23353CC0 /* auto_job_c_uo.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = CDFC43DA81C3F39845355DA0 /* auto_job_c_uo.hh */; };
+		23969340755119578894A71E /* ClosedFileInputSource.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D55848AA9E4FA30BD1FA13FF /* ClosedFileInputSource.hh */; };
+		23B69B0229B6C8CC982CDFAD /* Util.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 22240577C595C1E01BF5C2C1 /* Util.hh */; };
+		25144BE19F69C89ABF8E24BD /* Pl_Count.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B9C89389C1A7E688A05B9DE7 /* Pl_Count.hh */; };
+		270A14CB6227351AD3837A22 /* Pl_Flate.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5060D2B356B55BF7F3A37E8E /* Pl_Flate.hh */; };
+		279C7BE0D19676B3DB4AE338 /* QPDF.cc in Sources */ = {isa = PBXBuildFile; fileRef = CF93E8FFD6BB949DAC81FC8A /* QPDF.cc */; };
+		2845F2F24583472F0A86CB13 /* Pl_RunLength.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B61E58C6A464912106C00DB1 /* Pl_RunLength.hh */; };
+		2849DC428CAFFA7F8CA8B563 /* Pl_ASCII85Decoder.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7E2D20C166FD80C580D0A599 /* Pl_ASCII85Decoder.cc */; };
+		28C97C6FF1A816CACA126233 /* auto_job_c_enc.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = C98388591AD314A739E788CE /* auto_job_c_enc.hh */; };
+		28DDB54FA06B4F3E23444A2A /* sph_sha2.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0B315C365DE478249C0643C0 /* sph_sha2.h */; };
+		2A0A5A81D663A10103F7E442 /* auto_job_completion_zsh.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = FA7B8AD1094FA3758BDA6EE0 /* auto_job_completion_zsh.hh */; };
+		2ADF6596D8992B3930F33369 /* JSON_writer.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D59846D14AC51263F8A8CA31 /* JSON_writer.hh */; };
+		2AEE2240F0FCFD0F4699EED8 /* QPDFTokenizer_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B16E2950EDD43422F6FE7699 /* QPDFTokenizer_private.hh */; };
+		2CCEBD8D8203D517D5892743 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8828A66D4D038788FC16D2BD /* ContentView.swift */; };
+		2D2D799CCA16C1D5548F0CDE /* SF_DCTDecode.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 32F91CB8638764D92D45CE8B /* SF_DCTDecode.hh */; };
+		2D3B17096CD35F5149AC1104 /* auto_job_c_copy_att.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 34E820A01E52A41E88070D2C /* auto_job_c_copy_att.hh */; };
+		2D6FAEE5091860DAF7FA3123 /* AppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF5E2470943502CA38F1AD8 /* AppShortcuts.swift */; };
+		2D8BB70C4C7F160D84A30969 /* Pl_TIFFPredictor.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8D1FA8A6E972542F1E3084DB /* Pl_TIFFPredictor.cc */; };
+		2DFDD859562EADBD31FFFED8 /* QPDF_String.cc in Sources */ = {isa = PBXBuildFile; fileRef = F43A8FCC6483AB815C3A1393 /* QPDF_String.cc */; };
+		2E37F35D7D73103D7631B661 /* QPDFObjectHandle_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9D1A5055718DC47661F17A6B /* QPDFObjectHandle_private.hh */; };
+		2EAA0CA5CDAE4C1A9BBFF197 /* Pl_Buffer.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 79E09A46EB72FF4BCDA5B5B3 /* Pl_Buffer.hh */; };
+		2F90F3F77A86683A6490AE68 /* ContentNormalizer.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D5A2A105BE2DA9B40A12208A /* ContentNormalizer.hh */; };
+		32BFDA652E7D65628C1D5671 /* QPDF_Array.cc in Sources */ = {isa = PBXBuildFile; fileRef = 99CD826CE5C1CA07D9F7306F /* QPDF_Array.cc */; };
+		339FCB737A8C27393784BEEA /* SecureRandomDataProvider.cc in Sources */ = {isa = PBXBuildFile; fileRef = 793445A2CA62EDF1C7181BCE /* SecureRandomDataProvider.cc */; };
+		340C3FC6559B91F6287F7F9C /* auto_job_c_att.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = F136509DC45FD794D955A804 /* auto_job_c_att.hh */; };
+		35CEA0856578BBC0731A2604 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D0CA64322CC50C2967C1617 /* SettingsView.swift */; };
+		363EC0AE83E2CF3B92DA9573 /* QTC.cc in Sources */ = {isa = PBXBuildFile; fileRef = 99FFB3DB0E32F740878F10DE /* QTC.cc */; };
+		369B198400D558079520A85D /* QPDF_pages.cc in Sources */ = {isa = PBXBuildFile; fileRef = D4AE21F49D212F59BE465A30 /* QPDF_pages.cc */; };
+		36A94926672FA08075B489D8 /* Pl_LZWDecoder.cc in Sources */ = {isa = PBXBuildFile; fileRef = 489059C689B50720BF0CECBD /* Pl_LZWDecoder.cc */; };
+		37D82B262875443957299039 /* qpdf-c.cc in Sources */ = {isa = PBXBuildFile; fileRef = 98CBC43C320D6E67E18F4020 /* qpdf-c.cc */; };
+		38AE1F7EE3C0DE6BBE4F0999 /* QPDFMatrix.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1AF253CF958C9D143A652A7E /* QPDFMatrix.cc */; };
+		3AAAB7E099193862922F46FB /* QPDF_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A1BF6B6444F4BC393F8AB86D /* QPDF_private.hh */; };
+		3B5D4FC294661A9C2B8EDCC2 /* QPDFCryptoProvider.cc in Sources */ = {isa = PBXBuildFile; fileRef = A269CF0CB2450C56040F3D32 /* QPDFCryptoProvider.cc */; };
+		3E8B1A0ED17AEB370C18EBC8 /* InsecureRandomDataProvider.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7374D9E92D507297295E785D /* InsecureRandomDataProvider.hh */; };
+		3F35C543E3A9C283CC5D7A83 /* PDFVersion.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 49769BEDC2E3F5C516A50342 /* PDFVersion.hh */; };
+		3FC793BDFD65944243EEF05E /* ToolViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4802012D60FC31173CF63A2B /* ToolViews.swift */; };
+		4056586A7093DB3EFCFEA7F3 /* RC4.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9BB8ADCE431CFFF33C2331DD /* RC4.hh */; };
+		409F2B6141D96E3DE4A33933 /* PDFVersion.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7DC499B55D0CF2EE84DF8C5C /* PDFVersion.cc */; };
+		416E5274280288E2DD488486 /* QPDFObject.cc in Sources */ = {isa = PBXBuildFile; fileRef = 318218AA6DA8161D68EFF1C1 /* QPDFObject.cc */; };
+		4182E77435C05D0C904F8E13 /* QUtil.cc in Sources */ = {isa = PBXBuildFile; fileRef = AF676780077B5776EB91A1D5 /* QUtil.cc */; };
+		42752C82886B2463E44D6A01 /* QPDFDocumentHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7DC58A954FE3558BE4FEFAEE /* QPDFDocumentHelper.cc */; };
+		42C2842EA63B4667C5146AAE /* QPDFObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = E08D0645ABA5E114B6246961 /* QPDFObjectHelper.hh */; };
+		42FEF3DD32B46C902633A560 /* Pipeline.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4951BE00B62C328BC1015F26 /* Pipeline.cc */; };
+		45130370469D1F3B3D528EA3 /* QPDFObject_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7BF8256FA44E324E192C670D /* QPDFObject_private.hh */; };
+		454F4D028FEDDB40CCE703CF /* Pl_OStream.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0884B72C8BE0516F818A64BA /* Pl_OStream.cc */; };
+		4550C70B5E5A2242EE193233 /* sph_types.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 695459E181079ACCDE5F02BA /* sph_types.h */; };
+		45F12DA87F991DBC43354808 /* OffsetInputSource.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 801D4CEF96A74C7FA269AAB5 /* OffsetInputSource.hh */; };
+		45F979E66115897E1806606E /* QPDFNameTreeObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 39D047A131AEC32D1F287264 /* QPDFNameTreeObjectHelper.cc */; };
+		47E1B4B7E7AF273F84B4C29A /* EngineRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B42633D019FE6FCC975A74E /* EngineRegistry.swift */; };
+		4B0473747D301CEB5E473197 /* Pl_Function.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0AAC2037EC61750D5F866CD3 /* Pl_Function.cc */; };
+		4D8C4D47EC238A31BFAC635B /* auto_job_init.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = ED3C25D98CD5D9E93481407E /* auto_job_init.hh */; };
+		4EFBEF1EFE93E4E066E88A8F /* QPDFOutlineDocumentHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 45B867DB9F83A6637CC092C2 /* QPDFOutlineDocumentHelper.cc */; };
+		4FCB21FF35915625E5F7D7C5 /* RandomDataProvider.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D1350812908377AE26860922 /* RandomDataProvider.hh */; };
+		4FD94B3691B607033C2259FE /* auto_job_completion_bash.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = F3A255512BB29DEFE91E18E1 /* auto_job_completion_bash.hh */; };
+		4FF47D8762095AC6A7E959EF /* QPDF_Dictionary.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0AF946E3BE9C75C3ABB2045C /* QPDF_Dictionary.cc */; };
+		507C61AFEE61093B7AAB3200 /* XMLCoder in Frameworks */ = {isa = PBXBuildFile; productRef = A31B4E5CF920C1BCD92B07A6 /* XMLCoder */; };
+		524F4F0D3A45B5E09F244C3B /* SwiftDocX in Frameworks */ = {isa = PBXBuildFile; productRef = 4013C7C2C10F6BFA0E0E16D0 /* SwiftDocX */; };
+		5257FA47D1A09B869CE118DB /* bits_functions.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3C48CA462F5CBA9AE5A88ED7 /* bits_functions.hh */; };
+		52BC16907476A41936564A60 /* Pl_AES_PDF.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2638C9B53A20E6804AF4FD37 /* Pl_AES_PDF.cc */; };
+		5400414F55DEBE0ABDB133FA /* QPDFStreamFilter.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A37C2BB967CB2FD07559AEE3 /* QPDFStreamFilter.hh */; };
+		54C6225576488F4ADEC2CA9D /* BufferInputSource.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7695F7A9BEC158594DB272C7 /* BufferInputSource.hh */; };
+		5605E92CA19E1D75B7CE1427 /* QPDFFormFieldObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 89198E2328FB4B2ED0ADF151 /* QPDFFormFieldObjectHelper.cc */; };
+		579F1DBFB5A11346549BEEAC /* QPDFOutlineDocumentHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 98A02F1563EF4CB0C907B64B /* QPDFOutlineDocumentHelper.hh */; };
+		57A55A17E8FF61C1CC49522A /* AcroForm.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1FD23020279E7527ADDFE3C7 /* AcroForm.hh */; };
+		57EA63F1E5ED7369A3A56D66 /* DLL.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = C11B0FF79DC857333A8444A6 /* DLL.h */; };
+		5BDA17C353C6508534E4726C /* CryptoOffice in Frameworks */ = {isa = PBXBuildFile; productRef = 8DE097D8CDEBE783EE1B1CDD /* CryptoOffice */; };
+		5BDE5B245AE8EA515F24900B /* Pl_DCT.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = EEDD9E59F35FF4DE337B23A9 /* Pl_DCT.hh */; };
+		5CAED75175E2895077283018 /* Pl_RC4.cc in Sources */ = {isa = PBXBuildFile; fileRef = 848ADA0AD53DC4B21188B16E /* Pl_RC4.cc */; };
+		5D2471C6E84E33DC08EA3B1A /* ObjectHandle.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6D3EB4B9E3D7924668777754 /* ObjectHandle.hh */; };
+		5F67B49349A3E71CAD37C732 /* qpdflogger-c.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7FEB41573158A77BCB29391C /* qpdflogger-c.h */; };
+		5FBD03D3C77926913EC1E669 /* SecureRandomDataProvider.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 408A09C718A7BB1FFA507ABB /* SecureRandomDataProvider.hh */; };
+		601578585928C7A370AAFD8B /* Pl_Discard.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2919E24844230DC4C499C9DB /* Pl_Discard.hh */; };
+		604FBA7CC1A7B9B26BA583E1 /* QPDFFormFieldObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = AE4AFBC6D74833C58ABF98CD /* QPDFFormFieldObjectHelper.hh */; };
+		607CCDDFFC44524FC685C2EB /* qpdflogger-c.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1257F76D921058EB2D1355FB /* qpdflogger-c.cc */; };
+		60A5E06299266CEB527201BD /* Pl_StdioFile.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 13845428F7DBBFF94EF6085E /* Pl_StdioFile.hh */; };
+		60D7C935F88FF4A4E7422B4F /* AES_PDF_native.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3954514055E866C9EC4CF9D4 /* AES_PDF_native.cc */; };
+		6561C10779337319EC1A097D /* UniversalConversionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A6B5094B4F7371A72C09B43 /* UniversalConversionService.swift */; };
+		67C4AECB7FCE555491AF12A4 /* CMakeLists.txt in Resources */ = {isa = PBXBuildFile; fileRef = 24E9EA559FB85D7AF9174EC7 /* CMakeLists.txt */; };
+		67FC6E581AF9836E248A89BF /* Pl_SHA2.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 852D533BCF5ED679162AF13F /* Pl_SHA2.hh */; };
+		6861EFE9924B32A5CB68E453 /* FileInputSource.cc in Sources */ = {isa = PBXBuildFile; fileRef = E411D7E3DA8B0FB5FFE3FDC1 /* FileInputSource.cc */; };
+		68E78AFFD5E1B736CA589D39 /* QPDFPageObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = D5858554A09784D2F45D7552 /* QPDFPageObjectHelper.cc */; };
+		6A95425E1E2B1368FD546290 /* VMSQPDFBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = 25451E78A7B403400DD19665 /* VMSQPDFBridge.mm */; };
+		6B352744C22F92DCBF1D1727 /* QPDFAnnotationObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9EAF6E0009AD8A1AB7D49640 /* QPDFAnnotationObjectHelper.cc */; };
+		6B648AA588DD90FC52613FF2 /* QPDFUsage.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9F3E7282172A7700842D488C /* QPDFUsage.cc */; };
+		6D19D8EC2FD10A1BDF284C6F /* OffsetInputSource.cc in Sources */ = {isa = PBXBuildFile; fileRef = E11A7CA1FD62C7F187DE3E48 /* OffsetInputSource.cc */; };
+		6E03C4E33AE03E0ADBC2074A /* QPDFEmbeddedFileDocumentHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8EC3D301685518BC3E09986B /* QPDFEmbeddedFileDocumentHelper.hh */; };
+		6E318660E3ECF12DA1424572 /* QPDF_Stream.cc in Sources */ = {isa = PBXBuildFile; fileRef = 04BA390DF1D7F09EAD94D403 /* QPDF_Stream.cc */; };
+		6FC52DF075257F08B8EBE4EE /* QPDFJob_argv.cc in Sources */ = {isa = PBXBuildFile; fileRef = BD2973D98AC72603AAB4D9CF /* QPDFJob_argv.cc */; };
+		70D1FFD0F43EC5AFB1924650 /* Pl_Count.cc in Sources */ = {isa = PBXBuildFile; fileRef = B1799981C872BE09C5D2285A /* Pl_Count.cc */; };
+		70EADC9A1E2B2D83BD8FFD7A /* auto_job_c_pages.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 710313621C820824DDCFD74C /* auto_job_c_pages.hh */; };
+		7155CF51A2660B99C6179F3E /* SF_ASCII85Decode.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8D7E0B8BD372C19006691E9F /* SF_ASCII85Decode.hh */; };
+		71F8F5E116D66DDEF56C1E0A /* QPDFEmbeddedFileDocumentHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6830F18C39790A2B7E301ECD /* QPDFEmbeddedFileDocumentHelper.cc */; };
+		7214E8B8649E500C871E056F /* MD5_native.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3EAEFB235637E33447AE3500 /* MD5_native.cc */; };
+		735403F0B4706209654A96EB /* QPDFObject.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = DD6570546472041224AD8580 /* QPDFObject.hh */; };
+		73D97C9E6A3B79F88B73AC70 /* assert_test.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = B09028B88CABC627BD36CB45 /* assert_test.h */; };
+		7459DC90879F0FFB2321B315 /* QPDFCryptoImpl.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9C2A8C8336D267DB41FF6EA0 /* QPDFCryptoImpl.hh */; };
+		7468C048D74AF8A394B65C85 /* qpdf-c.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3B95A8C5071D2B822B6BD2AC /* qpdf-c.h */; };
+		783301EB6DBBF9594B795CF3 /* xlsxwriter in Frameworks */ = {isa = PBXBuildFile; productRef = 6ADBF8644B42AC82D41604F7 /* xlsxwriter */; };
+		7A1F018D37841265C5EBB82F /* QPDFCrypto_openssl.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = BD0689732DA231BB0D85A6A0 /* QPDFCrypto_openssl.hh */; };
+		7A8A588F8B187C6D391B18D5 /* QPDFPageDocumentHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7CCF4C662198939319A41E5E /* QPDFPageDocumentHelper.hh */; };
+		7B2CE5A3FAE58961B867E00D /* ObjTable.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 654BF8161607544AAD56A7BF /* ObjTable.hh */; };
+		7B548908ABDD970EFC7A50B7 /* Pl_ASCIIHexDecoder.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = C099BB6EA409248464C0829B /* Pl_ASCIIHexDecoder.hh */; };
+		7B92BC4EC2577DA05EEB49EA /* QPDFTokenizer.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = F329802B47A70EE10A5917DB /* QPDFTokenizer.hh */; };
+		7CDCF21922A567821E30CCA5 /* InsecureRandomDataProvider.cc in Sources */ = {isa = PBXBuildFile; fileRef = 158871C321153228DB632B18 /* InsecureRandomDataProvider.cc */; };
+		7CE5C5FA455B6D77AC82A166 /* Pl_ASCIIHexDecoder.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3ED8568D5B7448B911019472 /* Pl_ASCIIHexDecoder.cc */; };
+		7D35FF589FF735C6431B2314 /* JSONHandler.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 655B564AE5023364EDCAF3C2 /* JSONHandler.hh */; };
+		7E30EC2D1915ADC299DA0121 /* sha2big.c in Sources */ = {isa = PBXBuildFile; fileRef = 32330A2395548208174CAE7F /* sha2big.c */; };
+		7EA3594D2E915C49AFB85F81 /* auto_job_c_global.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 32EB142F10E30DDEA1F50AAF /* auto_job_c_global.hh */; };
+		7EA43FF15744CDFFDECC9E9E /* ResourceFinder.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 43F23624084FF1B1F3DA36A3 /* ResourceFinder.hh */; };
+		7EFD5E286A83060A330F9DEB /* QPDF_objects.cc in Sources */ = {isa = PBXBuildFile; fileRef = 06BBF7B652486B7A4135760A /* QPDF_objects.cc */; };
+		8179610174227BBFB7FCAF74 /* QPDFNameTreeObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = DD12E976C0AD7484AF5DCCB4 /* QPDFNameTreeObjectHelper.hh */; };
+		8199F4B651363AD5F56A7B7A /* Pl_RunLength.cc in Sources */ = {isa = PBXBuildFile; fileRef = D4CE231374A1F6F0EE9AFA71 /* Pl_RunLength.cc */; };
+		8313CF51C3094B6B7429FEB6 /* Pl_RC4.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0113FF97AD4A67E91DF9E128 /* Pl_RC4.hh */; };
+		843C277C93C4BE4732D283BC /* QPDFJob.cc in Sources */ = {isa = PBXBuildFile; fileRef = CF1910609D85C19B12731AA6 /* QPDFJob.cc */; };
+		858278378D4AB79A56D9D7B3 /* Pipeline.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = F74B569F19842723F38237CB /* Pipeline.hh */; };
+		8C362121C1A4EF14A4A935DA /* QPDFStreamFilter.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2524177CE1C0CECB5EEC4F7E /* QPDFStreamFilter.cc */; };
+		8D3E530F7CA482E2AB897C85 /* QPDF_encryption.cc in Sources */ = {isa = PBXBuildFile; fileRef = FCD2825A9F2C348D1A983D09 /* QPDF_encryption.cc */; };
+		8D706364395A0C3BE315B880 /* auto_job_help.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = E809227ED80CB87F9145C225 /* auto_job_help.hh */; };
+		901CF1C0D4FC85F593F93EA0 /* QPDF_Name.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2E8186DA9EE9E5D8F3073184 /* QPDF_Name.hh */; };
+		902366D8093C37A902F7D3BB /* qpdf-config.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 4641031BF78FCF0B899BA706 /* qpdf-config.h */; };
+		9080602E5A7E2A73881F06E2 /* QPDFCrypto_gnutls.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8C7DA2BDAA15A3B66DB5F907 /* QPDFCrypto_gnutls.hh */; };
+		914B08466AA9F51A7EF96DCE /* sha2.c in Sources */ = {isa = PBXBuildFile; fileRef = 78D9A4358168F2331A81FCF1 /* sha2.c */; };
+		922BE2A7F59536EE44560C1B /* QTC.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 4C676E90458C83E6BC22B094 /* QTC.hh */; };
+		9504197A3953429BAC93F79A /* IOSLocalDocumentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3CFF629795C1C33BD949A3E /* IOSLocalDocumentEngine.swift */; };
+		9696DA707D5875DB7AC87271 /* Types.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7A97E5891EE06C62645AE2B3 /* Types.h */; };
+		9725119417C322B87D8E4FF3 /* QPDFUsage.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7AD93F2E2694D4657C3EF958 /* QPDFUsage.hh */; };
+		97D539078E04758C96EBF98E /* ProfessionalToolViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B242E476F36F22372E6FA5 /* ProfessionalToolViews.swift */; };
+		98FE9675C63E16E99122EAB3 /* XMLCoder in Frameworks */ = {isa = PBXBuildFile; productRef = C499D16B45EB4E89E86EAF41 /* XMLCoder */; };
+		99940B21EA6DC5C3BD89048B /* ClosedFileInputSource.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3DB0FFF3D67AEBF8637F0EAD /* ClosedFileInputSource.cc */; };
+		9A675CBE0BC92CC5A6EB8C32 /* Pl_LZWDecoder.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 38B73B68903629B33D1DF469 /* Pl_LZWDecoder.hh */; };
+		9A9899B3F0266A9CD2060EBE /* Buffer.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = C13F93435525ED083C0ADA52 /* Buffer.hh */; };
+		9AF840CCFF3E96862387E392 /* global_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B4C61F913BD556E1B81AA8B8 /* global_private.hh */; };
+		9C695D2DF47AD5BA03D6DD30 /* QPDFOutlineObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A1B34C5B475241C0F74E7487 /* QPDFOutlineObjectHelper.hh */; };
+		9CC0CCDD8FF21718488C2A4E /* Pl_Base64.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 36479F8279C83B763C7BD863 /* Pl_Base64.hh */; };
+		9ECC169827C5932EEE5A3358 /* SHA2_native.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8F4AC24F3E6BA99ADA2D4BC6 /* SHA2_native.hh */; };
+		A128DEB4F28752796BA1AF71 /* QPDFTokenizer.cc in Sources */ = {isa = PBXBuildFile; fileRef = 93E94D668F483B9868B22FF7 /* QPDFTokenizer.cc */; };
+		A67954C1FCBB8F1B4F956A88 /* QIntC.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 484E146338608A089E26FAC8 /* QIntC.hh */; };
+		A77E0EEC8EED754422851335 /* RC4_native.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8D45D68E67CD406012559760 /* RC4_native.cc */; };
+		A9219938188FF965B27F1D70 /* Pl_AES_PDF.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1316E0A67CD4BD586C86C1A9 /* Pl_AES_PDF.hh */; };
+		A9939404B6147B7100699F7D /* QPDFCrypto_native.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 39AF1157D5D22A03EF4D06B7 /* QPDFCrypto_native.hh */; };
+		A998F0F50E5363872ABE8477 /* QPDFPageObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = AE115E24969AD5CE9792B6B8 /* QPDFPageObjectHelper.hh */; };
+		A9C5B5FCE7EC1C35F1F4B692 /* FileInputSource.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 81C0B1833C1C176B0FBD1F4F /* FileInputSource.hh */; };
+		AA32127A0B6CF429BCD9D72F /* QPDFAcroFormDocumentHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1459BC5D61F6B19A231051E2 /* QPDFAcroFormDocumentHelper.cc */; };
+		AA53DBAAA19389EBE7ADE2A8 /* QPDFDocumentHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7B8074B9E4C3FA0BDA03D03B /* QPDFDocumentHelper.hh */; };
+		AAA1510EB5F9B53750C551C0 /* QPDFSystemError.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4F184C56B8F02F5EB9DC3636 /* QPDFSystemError.cc */; };
+		ABC262B0688857C86CFBF415 /* RC4.cc in Sources */ = {isa = PBXBuildFile; fileRef = DC8161AB6C4B13F12D9CEAFE /* RC4.cc */; };
+		ABEF79A925DA3FCA38ABFC68 /* QPDFFileSpecObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A7F8FC459CC9BAC1C57AA8A9 /* QPDFFileSpecObjectHelper.hh */; };
+		AC874737B5DB2C29E4FCBAA5 /* QPDFObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = E87A0ACB3FB08BC59DFA89D6 /* QPDFObjectHelper.cc */; };
+		ACDE9EF4A7AEAC35793F7032 /* QPDFObjectHandle.cc in Sources */ = {isa = PBXBuildFile; fileRef = 34234BC502EC4663D744C604 /* QPDFObjectHandle.cc */; };
+		AE0FB51F06FF93E9596DC2C9 /* SF_ASCIIHexDecode.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 490BE71C04153C08303C5123 /* SF_ASCIIHexDecode.hh */; };
+		B0CE4306212F8BD7882D4BE9 /* QPDFWriter_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D08B56A28233CB9CE22612DF /* QPDFWriter_private.hh */; };
+		B2A5BA98BCFB2CF2B06F69B5 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = D03AEC962409253092963D7C /* ZIPFoundation */; };
+		B2EE346A926F48D2977D4B9C /* JSON.cc in Sources */ = {isa = PBXBuildFile; fileRef = DF133E429A85FA64BD54F040 /* JSON.cc */; };
+		B45DA949B89D1F0834217CE8 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767E39E25379C33C6E44FC39 /* Settings.swift */; };
+		B5AC23A31BF2CA76A5B29CCA /* QPDFPageLabelDocumentHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A677D1D6154DBAF346471C6A /* QPDFPageLabelDocumentHelper.hh */; };
+		B5EC92395BBD1C81A443A694 /* Pl_QPDFTokenizer.cc in Sources */ = {isa = PBXBuildFile; fileRef = C38E46926D938340003F5173 /* Pl_QPDFTokenizer.cc */; };
+		B64DCB5569FA2BA0BC669B3D /* SF_FlateLzwDecode.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5B7D52CEED20431E336185BA /* SF_FlateLzwDecode.hh */; };
+		B78286D9235873A0A5B04585 /* QPDFSystemError.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 381FB260D7C1215A19F83C46 /* QPDFSystemError.hh */; };
+		B7A5E4465A203E2A42D697B4 /* libQPDFiOSStatic.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B59830B682BC7B0905630AD7 /* libQPDFiOSStatic.a */; };
+		B80D2BC012877CBC738220B9 /* QPDFOutlineObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = AEDB0A200027F6494EA89495 /* QPDFOutlineObjectHelper.cc */; };
+		B8A12803A501CF5DC21FFBAA /* BitWriter.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = CC058662168858AA60FDFA29 /* BitWriter.hh */; };
+		BA4BE5EABA9765863F304A39 /* QPDFObjectHandle.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = BCDD4D704314DC6F1E955DF8 /* QPDFObjectHandle.hh */; };
+		BA6A9A978B51682D18C9F682 /* qpdf-config.h.in in Resources */ = {isa = PBXBuildFile; fileRef = B7ECD71288BC6B594D99D3C2 /* qpdf-config.h.in */; };
+		BAEC20F175E9C9DE0C9F722D /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D99C2E23F8C3FAF6517B639D /* DesignSystem.swift */; };
+		BB28270C71DF4DCF0BEB2A4A /* QPDFJob.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = A331D5C9A5D2E9C662FB3799 /* QPDFJob.hh */; };
+		BCC1B81E27CE8D96E7F1E592 /* qpdfjob-c.cc in Sources */ = {isa = PBXBuildFile; fileRef = 50B0430EA5657A7F420D4299 /* qpdfjob-c.cc */; };
+		BED2AF903995503EE44C6515 /* QPDFJob_config.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9A13E251D571B3BDAC06F310 /* QPDFJob_config.cc */; };
+		BFEEB056AB863A50EF2655F7 /* JSONHandler.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6D47E225212B16BC74DC5DA7 /* JSONHandler.cc */; };
+		C172268DC726B20EBBFDEE02 /* QPDFAcroFormDocumentHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B661EA7F4A50D1EEBDB14503 /* QPDFAcroFormDocumentHelper.hh */; };
+		C20AB112A6322FBDB0F9ACB7 /* auto_job_json_decl.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5F03A68DF22A50D0D1942415 /* auto_job_json_decl.hh */; };
+		C244560A6C221A1403743E1A /* QPDFLogger.cc in Sources */ = {isa = PBXBuildFile; fileRef = 579BC1E7DFFF34B3554601BC /* QPDFLogger.cc */; };
+		C2A5D977A3D86F84FC12D9DD /* MD5_native.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 40653F8AF89F775A8DAA23F3 /* MD5_native.hh */; };
+		C2C0CEC43DB1DFC2C2BBAD48 /* Pl_QPDFTokenizer.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = E5F7EF0C0408F5A45BD36904 /* Pl_QPDFTokenizer.hh */; };
+		C3498186025A3A4BB3E5BDAC /* Pl_String.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = DEA7D70B1D19B9B5B4A006DB /* Pl_String.hh */; };
+		C41E7E79BBD1781261FB7918 /* rijndael.cc in Sources */ = {isa = PBXBuildFile; fileRef = 595A6D4C78D1C3EBAAE29DD4 /* rijndael.cc */; };
+		C56A7EAC775446834E072012 /* VmShellPDFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9D432E7731D21168565A8FF /* VmShellPDFApp.swift */; };
+		C5C2AF5051DF35261B3D535B /* auto_job_c_main.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9C34C0A946BF506221C4CC23 /* auto_job_c_main.hh */; };
+		C636E9E0B0C72F8819B89489 /* xlsxwriter in Frameworks */ = {isa = PBXBuildFile; productRef = 6EAB3DDF5875210AFC75B8AD /* xlsxwriter */; };
+		C69EDF1A8E9AFE8134CFC3B0 /* qpdfjob-c.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 77FFDDF3511EE2985B97D508 /* qpdfjob-c.h */; };
+		C6F32B76EC77950437ADE4EE /* PDFOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D051D643B2C7640071F0DE4 /* PDFOperations.swift */; };
+		C7201BDFFC240078C2DF4BF0 /* QPDFFileSpecObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3182CED5655B44E475647A91 /* QPDFFileSpecObjectHelper.cc */; };
+		C8D2FA9284CE344CB015DDBD /* QPDF_linearization.cc in Sources */ = {isa = PBXBuildFile; fileRef = 59753BE1573263BAF20AB060 /* QPDF_linearization.cc */; };
+		C96893B22E16430F63A27966 /* Pl_Function.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = CC203A32950D78F700B1989B /* Pl_Function.hh */; };
+		CBC3DA12463730D25630B598 /* SHA2_native.cc in Sources */ = {isa = PBXBuildFile; fileRef = FB3DEF34A0B763D1548E205F /* SHA2_native.cc */; };
+		CBCEA4078ECEF52664FB62D1 /* Pl_Discard.cc in Sources */ = {isa = PBXBuildFile; fileRef = 50D5C121D7C511A8C4C023AF /* Pl_Discard.cc */; };
+		CCD96962024C06B49C861D88 /* QPDFParser.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6E5A44BA02814FB79B0444C8 /* QPDFParser.hh */; };
+		CD1531A0A810F323770CE7E5 /* InputSource.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4D13C4A196A314E0E602279A /* InputSource.cc */; };
+		CD73533E9BB4C82D60E4841D /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 17672DD23EC2C01664138F16 /* ZIPFoundation */; };
+		CE60B276DAABE0C46939808E /* PDFiumBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B41464C924DD08808DA63A /* PDFiumBootstrap.swift */; };
+		CFD733B517227F728BA78EA5 /* QPDFWriter.cc in Sources */ = {isa = PBXBuildFile; fileRef = 33D31F1BEBB1FF2E785B051F /* QPDFWriter.cc */; };
+		D1A50338B3FF4A84DBBDC4AD /* global.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1F80F821002FDB0B993BEA9B /* global.cc */; };
+		D27B42214C44CE3E6A21E37A /* ResourceFinder.cc in Sources */ = {isa = PBXBuildFile; fileRef = A8AC9C15631D14F509578C08 /* ResourceFinder.cc */; };
+		D2CD9F002C74952AC93A8DC2 /* RC4_native.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 44A805E97BD9F38A22B601D0 /* RC4_native.hh */; };
+		D2E752DA896008886FDF18A6 /* QPDFPageLabelDocumentHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 09D5E670877787604409169A /* QPDFPageLabelDocumentHelper.cc */; };
+		D37919D2037A94A7CF4B3390 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE4F253F822A5F9B0AC22ADE /* AboutView.swift */; };
+		D37F438EBCE6280DDF663DDC /* QPDFObjGen.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = C0A903A2BC2387DEA1FB879E /* QPDFObjGen.hh */; };
+		D3A91016E2C8C724D2A26BF6 /* Pipeline_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3B7E9E87FB5218BC4EE3742F /* Pipeline_private.hh */; };
+		D3FF1DA17F7FF8BF0515BE0B /* global.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 16A23D9E9FEADA5540FF4FCA /* global.hh */; };
+		D41994846B657A3BE344709B /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = F0C41C9D2F839E04CD1FE820 /* AppIcon.icns */; };
+		D45913A9593EDEA350798220 /* Pl_SHA2.cc in Sources */ = {isa = PBXBuildFile; fileRef = 24DB9C74403F24D93CF88803 /* Pl_SHA2.cc */; };
+		D5CD0EAB4EFB45DB60262184 /* BitStream.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = B4D02A7C89811306C1FA100B /* BitStream.hh */; };
+		D7A1ACFB2F7490BC08C44732 /* CoreXLSX in Frameworks */ = {isa = PBXBuildFile; productRef = FE39F630147A2C09AF981319 /* CoreXLSX */; };
+		D94F1A0ADFC3818413CD98F9 /* auto_job_json_init.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1FFC74898376A31C7FC3070D /* auto_job_json_init.hh */; };
+		D95EB94CA7B74BEC8802FCC9 /* QPDFArgParser.cc in Sources */ = {isa = PBXBuildFile; fileRef = 920778684655BFC1B3B575EA /* QPDFArgParser.cc */; };
+		D9FBDE319441BD2094E9DC43 /* Pl_TIFFPredictor.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = F21EBFCC4EEC642273741F87 /* Pl_TIFFPredictor.hh */; };
+		DA85FE72D5975842AA41D9FA /* JSON.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = CBB13D8C0F0F935745155830 /* JSON.hh */; };
+		DB8FE03119801982600E6694 /* Pl_Base64.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2A148C91FC239AFC60D31BE5 /* Pl_Base64.cc */; };
+		DBEBD8BBC0A88C98E1736416 /* VMSPDFiumBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 18FA87CFD6139E67D89258A1 /* VMSPDFiumBridge.m */; };
+		DC688667FC8B6AB716204DC7 /* AppIconSource.png in Resources */ = {isa = PBXBuildFile; fileRef = 88CE85A2BA69D3B25715E67F /* AppIconSource.png */; };
+		DC68B9754396A99FC7504477 /* QPDFNumberTreeObjectHelper.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = BBA168F3FD711CDA0BC608EF /* QPDFNumberTreeObjectHelper.hh */; };
+		DC9A0D710F3F0E3895DE73DC /* QPDFExc.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = FB747FBEF28390B7B38F2622 /* QPDFExc.hh */; };
+		DD61047A82A06DFA7C21E1D4 /* SF_FlateLzwDecode.cc in Sources */ = {isa = PBXBuildFile; fileRef = CA9BC585BEE8E16F4CF6C2B2 /* SF_FlateLzwDecode.cc */; };
+		DF0B39C15FC180428533BF5B /* QPDF_json.cc in Sources */ = {isa = PBXBuildFile; fileRef = 934F9F18D9EC5E33F735DD01 /* QPDF_json.cc */; };
+		E184E8F671BB1F8B8DE91505 /* QUtil.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 54FC87002719F41A955231EB /* QUtil.hh */; };
+		E41BE7C0F2ACE15CAE68C734 /* ContentNormalizer.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0403E2CEF9B789A2825A14F4 /* ContentNormalizer.cc */; };
+		E42CC68832F6C0798784FBF1 /* QPDFExc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 529CACA78C9A556D4184DC83 /* QPDFExc.cc */; };
+		E60F46CD2E52827298A24D1C /* QPDFJob_json.cc in Sources */ = {isa = PBXBuildFile; fileRef = 57F42E9D6DFE6E32BA4B22E8 /* QPDFJob_json.cc */; };
+		E6A382153A2D422A6E639CC3 /* CryptoOffice in Frameworks */ = {isa = PBXBuildFile; productRef = 3BF9BE7170CA2CB4CAC0F3BB /* CryptoOffice */; };
+		E6A8A23F932D08EAE3F47BC0 /* QPDFParser.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0FE64CECDB5B305B03306771 /* QPDFParser.cc */; };
+		E749155FD8E8B5489F957B82 /* assert_debug.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EDE282335F01D69F6506E87C /* assert_debug.h */; };
+		E9ACC78396FFF185ECA7E555 /* QPDFLogger.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5FFC43615DBEFA5B7C898692 /* QPDFLogger.hh */; };
+		E9D51634C6650959C6258E08 /* ProfessionalPDFService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCEB61C13BBA429930C6F5F3 /* ProfessionalPDFService.swift */; };
+		EC4CED674EF8F14D3F451E7B /* BitWriter.cc in Sources */ = {isa = PBXBuildFile; fileRef = C799F4B68E76BFD0AC2AB78C /* BitWriter.cc */; };
+		EC617FC13AEC8C5681B0200B /* BatchConversionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6325FE0C77113CAD76E4A9FE /* BatchConversionService.swift */; };
+		EC9C5AC71159301E5BC676DD /* Pl_ASCII85Decoder.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D1FB62628F85CDAE0E0B9A3C /* Pl_ASCII85Decoder.hh */; };
+		ECFD99405E20E08375A63BBD /* InputSource_private.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = D6AA7250AE8198F7440FFB70 /* InputSource_private.hh */; };
+		EDAB702F885B05C0354E7EDA /* QPDFEFStreamObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = DD18A87BE012F429D01F75C1 /* QPDFEFStreamObjectHelper.cc */; };
+		EDC2E9B84E7203EBAD3F1A22 /* auto_job_schema.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 96FB147006F0CD1B391AA3A1 /* auto_job_schema.hh */; };
+		EE142210C166C344E526E5F2 /* CryptoRandomDataProvider.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3F22A74C513A55E11405B5BC /* CryptoRandomDataProvider.cc */; };
+		F0D3764F0B1BC0D261CCB5CC /* Pl_PNGFilter.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 861A2444766717E995D3F56F /* Pl_PNGFilter.hh */; };
+		F162B0088A293033DE8A6CB9 /* CryptoRandomDataProvider.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 274570CD4F463C9B3E4F9676 /* CryptoRandomDataProvider.hh */; };
+		F29727DE4308EB146FD1FC0F /* QPDF.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 885774D546132C0E56606AB3 /* QPDF.hh */; };
+		F334E765C033113747E14452 /* InputSource.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 786DA73F0D76880958636C5A /* InputSource.hh */; };
+		F384DAB630BF825EBC499026 /* QPDFNumberTreeObjectHelper.cc in Sources */ = {isa = PBXBuildFile; fileRef = 026E81A2A030DC26CA227ED4 /* QPDFNumberTreeObjectHelper.cc */; };
+		F5D511774FAD4D7E15CD6D5B /* Constants.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 41ED5DC086241B4E53A77B51 /* Constants.h */; };
+		F62D87D91E93A2CBA77ECD68 /* Pl_Concatenate.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6ECD135BB81AB7D07060651C /* Pl_Concatenate.hh */; };
+		F6FCA14EB7A2C9509C6F1127 /* QPDFCrypto_native.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9E3373146ACFB958DF28B033 /* QPDFCrypto_native.cc */; };
+		F7F3DE077F9DE19B8777B520 /* QPDFMatrix.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6A595EA4636F04F8A6867E4B /* QPDFMatrix.hh */; };
+		F87391B68691A873FC9312DF /* Pl_OStream.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = BD4EE07FAC8DFEF92C3116E2 /* Pl_OStream.hh */; };
+		F8872AB33D9C27A02B20335E /* PDFModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23BC0C06887B6B9CADCB92BE /* PDFModels.swift */; };
+		F8E9BA50704116C5C6120594 /* auto_job_c_limits.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = CE65C93034510FF48D015696 /* auto_job_c_limits.hh */; };
+		F9012993631C34F5FB5E0E1E /* NNTree.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = BBE46BE580AF6C092CC2289B /* NNTree.hh */; };
+		F964D9491B60E7C633A5EA76 /* PointerHolder.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9255449EDF732C97494DFDD6 /* PointerHolder.hh */; };
+		FA073FEBD46399FB419944C9 /* QPDFWriter.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 10CDB905961B75C0F722CB13 /* QPDFWriter.hh */; };
+		FAC63BC89DA95AD53B10879E /* qpdflogger-c_impl.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 247F407A34C89A99AB64DF4E /* qpdflogger-c_impl.hh */; };
+		FB2600A3C6FFF1595D99FC57 /* Pl_Flate.cc in Sources */ = {isa = PBXBuildFile; fileRef = 03BD0C6B19293B540676E4ED /* Pl_Flate.cc */; };
+		FCD5E4FA3D48D691AD9E7B69 /* Pl_String.cc in Sources */ = {isa = PBXBuildFile; fileRef = 19FF85577CF75386999A0FCA /* Pl_String.cc */; };
+		FD92053CCED3C7CB2573E902 /* CoreXLSX in Frameworks */ = {isa = PBXBuildFile; productRef = 7B43B358F78ACF2261744678 /* CoreXLSX */; };
+		FE60FC45AF58AAB1FEF9D256 /* qpdf-c_impl.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0EB6722290E47941434D3392 /* qpdf-c_impl.hh */; };
+		FF56D37AD7A6BF052779F7D5 /* QPDFXRefEntry.hh in CopyFiles */ = {isa = PBXBuildFile; fileRef = F94A4F75B07453BF36DC130D /* QPDFXRefEntry.hh */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		55448ABEA77174B3D97A9EEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5506FBD45E7FBC6893BEA9D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AED18DBD0B16E863E71BB69D;
+			remoteInfo = QPDFiOSStatic;
+		};
+		6DE5E8459360F27659290540 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5506FBD45E7FBC6893BEA9D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1030FA01CC3DCEB48F599187;
+			remoteInfo = "VmShellPDF-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		36872A8C49D898764631BC41 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "include/$(PRODUCT_NAME)";
+			dstSubfolderSpec = 16;
+			files = (
+				0D5317B6C27C0F757B2BE682 /* AES_PDF_native.hh in CopyFiles */,
+				57A55A17E8FF61C1CC49522A /* AcroForm.hh in CopyFiles */,
+				D5CD0EAB4EFB45DB60262184 /* BitStream.hh in CopyFiles */,
+				B8A12803A501CF5DC21FFBAA /* BitWriter.hh in CopyFiles */,
+				9A9899B3F0266A9CD2060EBE /* Buffer.hh in CopyFiles */,
+				54C6225576488F4ADEC2CA9D /* BufferInputSource.hh in CopyFiles */,
+				23969340755119578894A71E /* ClosedFileInputSource.hh in CopyFiles */,
+				F5D511774FAD4D7E15CD6D5B /* Constants.h in CopyFiles */,
+				2F90F3F77A86683A6490AE68 /* ContentNormalizer.hh in CopyFiles */,
+				F162B0088A293033DE8A6CB9 /* CryptoRandomDataProvider.hh in CopyFiles */,
+				57EA63F1E5ED7369A3A56D66 /* DLL.h in CopyFiles */,
+				A9C5B5FCE7EC1C35F1F4B692 /* FileInputSource.hh in CopyFiles */,
+				F334E765C033113747E14452 /* InputSource.hh in CopyFiles */,
+				ECFD99405E20E08375A63BBD /* InputSource_private.hh in CopyFiles */,
+				3E8B1A0ED17AEB370C18EBC8 /* InsecureRandomDataProvider.hh in CopyFiles */,
+				DA85FE72D5975842AA41D9FA /* JSON.hh in CopyFiles */,
+				7D35FF589FF735C6431B2314 /* JSONHandler.hh in CopyFiles */,
+				2ADF6596D8992B3930F33369 /* JSON_writer.hh in CopyFiles */,
+				1DD103A276270667B601AD2A /* MD5.hh in CopyFiles */,
+				C2A5D977A3D86F84FC12D9DD /* MD5_native.hh in CopyFiles */,
+				F9012993631C34F5FB5E0E1E /* NNTree.hh in CopyFiles */,
+				7B2CE5A3FAE58961B867E00D /* ObjTable.hh in CopyFiles */,
+				5D2471C6E84E33DC08EA3B1A /* ObjectHandle.hh in CopyFiles */,
+				45F12DA87F991DBC43354808 /* OffsetInputSource.hh in CopyFiles */,
+				3F35C543E3A9C283CC5D7A83 /* PDFVersion.hh in CopyFiles */,
+				858278378D4AB79A56D9D7B3 /* Pipeline.hh in CopyFiles */,
+				D3A91016E2C8C724D2A26BF6 /* Pipeline_private.hh in CopyFiles */,
+				A9219938188FF965B27F1D70 /* Pl_AES_PDF.hh in CopyFiles */,
+				EC9C5AC71159301E5BC676DD /* Pl_ASCII85Decoder.hh in CopyFiles */,
+				7B548908ABDD970EFC7A50B7 /* Pl_ASCIIHexDecoder.hh in CopyFiles */,
+				9CC0CCDD8FF21718488C2A4E /* Pl_Base64.hh in CopyFiles */,
+				2EAA0CA5CDAE4C1A9BBFF197 /* Pl_Buffer.hh in CopyFiles */,
+				F62D87D91E93A2CBA77ECD68 /* Pl_Concatenate.hh in CopyFiles */,
+				25144BE19F69C89ABF8E24BD /* Pl_Count.hh in CopyFiles */,
+				5BDE5B245AE8EA515F24900B /* Pl_DCT.hh in CopyFiles */,
+				601578585928C7A370AAFD8B /* Pl_Discard.hh in CopyFiles */,
+				270A14CB6227351AD3837A22 /* Pl_Flate.hh in CopyFiles */,
+				C96893B22E16430F63A27966 /* Pl_Function.hh in CopyFiles */,
+				9A675CBE0BC92CC5A6EB8C32 /* Pl_LZWDecoder.hh in CopyFiles */,
+				01CFB5AD8EA1959BCDF2A128 /* Pl_MD5.hh in CopyFiles */,
+				F87391B68691A873FC9312DF /* Pl_OStream.hh in CopyFiles */,
+				F0D3764F0B1BC0D261CCB5CC /* Pl_PNGFilter.hh in CopyFiles */,
+				C2C0CEC43DB1DFC2C2BBAD48 /* Pl_QPDFTokenizer.hh in CopyFiles */,
+				8313CF51C3094B6B7429FEB6 /* Pl_RC4.hh in CopyFiles */,
+				2845F2F24583472F0A86CB13 /* Pl_RunLength.hh in CopyFiles */,
+				67FC6E581AF9836E248A89BF /* Pl_SHA2.hh in CopyFiles */,
+				60A5E06299266CEB527201BD /* Pl_StdioFile.hh in CopyFiles */,
+				C3498186025A3A4BB3E5BDAC /* Pl_String.hh in CopyFiles */,
+				D9FBDE319441BD2094E9DC43 /* Pl_TIFFPredictor.hh in CopyFiles */,
+				F964D9491B60E7C633A5EA76 /* PointerHolder.hh in CopyFiles */,
+				A67954C1FCBB8F1B4F956A88 /* QIntC.hh in CopyFiles */,
+				F29727DE4308EB146FD1FC0F /* QPDF.hh in CopyFiles */,
+				C172268DC726B20EBBFDEE02 /* QPDFAcroFormDocumentHelper.hh in CopyFiles */,
+				0262CA444A0E287AFBA43C26 /* QPDFAnnotationObjectHelper.hh in CopyFiles */,
+				0811E918E0F01C7827D683A2 /* QPDFArgParser.hh in CopyFiles */,
+				7459DC90879F0FFB2321B315 /* QPDFCryptoImpl.hh in CopyFiles */,
+				15E5EDF047E40CD559307183 /* QPDFCryptoProvider.hh in CopyFiles */,
+				9080602E5A7E2A73881F06E2 /* QPDFCrypto_gnutls.hh in CopyFiles */,
+				A9939404B6147B7100699F7D /* QPDFCrypto_native.hh in CopyFiles */,
+				7A1F018D37841265C5EBB82F /* QPDFCrypto_openssl.hh in CopyFiles */,
+				AA53DBAAA19389EBE7ADE2A8 /* QPDFDocumentHelper.hh in CopyFiles */,
+				1818A5FBF56D65BD2E00C0C6 /* QPDFEFStreamObjectHelper.hh in CopyFiles */,
+				6E03C4E33AE03E0ADBC2074A /* QPDFEmbeddedFileDocumentHelper.hh in CopyFiles */,
+				DC9A0D710F3F0E3895DE73DC /* QPDFExc.hh in CopyFiles */,
+				ABEF79A925DA3FCA38ABFC68 /* QPDFFileSpecObjectHelper.hh in CopyFiles */,
+				604FBA7CC1A7B9B26BA583E1 /* QPDFFormFieldObjectHelper.hh in CopyFiles */,
+				BB28270C71DF4DCF0BEB2A4A /* QPDFJob.hh in CopyFiles */,
+				1BCF5FAA7699B269291E6528 /* QPDFJob_private.hh in CopyFiles */,
+				E9ACC78396FFF185ECA7E555 /* QPDFLogger.hh in CopyFiles */,
+				F7F3DE077F9DE19B8777B520 /* QPDFMatrix.hh in CopyFiles */,
+				8179610174227BBFB7FCAF74 /* QPDFNameTreeObjectHelper.hh in CopyFiles */,
+				DC68B9754396A99FC7504477 /* QPDFNumberTreeObjectHelper.hh in CopyFiles */,
+				D37F438EBCE6280DDF663DDC /* QPDFObjGen.hh in CopyFiles */,
+				735403F0B4706209654A96EB /* QPDFObject.hh in CopyFiles */,
+				BA4BE5EABA9765863F304A39 /* QPDFObjectHandle.hh in CopyFiles */,
+				2E37F35D7D73103D7631B661 /* QPDFObjectHandle_private.hh in CopyFiles */,
+				42C2842EA63B4667C5146AAE /* QPDFObjectHelper.hh in CopyFiles */,
+				45130370469D1F3B3D528EA3 /* QPDFObject_private.hh in CopyFiles */,
+				579F1DBFB5A11346549BEEAC /* QPDFOutlineDocumentHelper.hh in CopyFiles */,
+				9C695D2DF47AD5BA03D6DD30 /* QPDFOutlineObjectHelper.hh in CopyFiles */,
+				7A8A588F8B187C6D391B18D5 /* QPDFPageDocumentHelper.hh in CopyFiles */,
+				B5AC23A31BF2CA76A5B29CCA /* QPDFPageLabelDocumentHelper.hh in CopyFiles */,
+				A998F0F50E5363872ABE8477 /* QPDFPageObjectHelper.hh in CopyFiles */,
+				CCD96962024C06B49C861D88 /* QPDFParser.hh in CopyFiles */,
+				5400414F55DEBE0ABDB133FA /* QPDFStreamFilter.hh in CopyFiles */,
+				B78286D9235873A0A5B04585 /* QPDFSystemError.hh in CopyFiles */,
+				7B92BC4EC2577DA05EEB49EA /* QPDFTokenizer.hh in CopyFiles */,
+				2AEE2240F0FCFD0F4699EED8 /* QPDFTokenizer_private.hh in CopyFiles */,
+				9725119417C322B87D8E4FF3 /* QPDFUsage.hh in CopyFiles */,
+				FA073FEBD46399FB419944C9 /* QPDFWriter.hh in CopyFiles */,
+				B0CE4306212F8BD7882D4BE9 /* QPDFWriter_private.hh in CopyFiles */,
+				FF56D37AD7A6BF052779F7D5 /* QPDFXRefEntry.hh in CopyFiles */,
+				901CF1C0D4FC85F593F93EA0 /* QPDF_Name.hh in CopyFiles */,
+				3AAAB7E099193862922F46FB /* QPDF_private.hh in CopyFiles */,
+				922BE2A7F59536EE44560C1B /* QTC.hh in CopyFiles */,
+				E184E8F671BB1F8B8DE91505 /* QUtil.hh in CopyFiles */,
+				4056586A7093DB3EFCFEA7F3 /* RC4.hh in CopyFiles */,
+				D2CD9F002C74952AC93A8DC2 /* RC4_native.hh in CopyFiles */,
+				4FCB21FF35915625E5F7D7C5 /* RandomDataProvider.hh in CopyFiles */,
+				7EA43FF15744CDFFDECC9E9E /* ResourceFinder.hh in CopyFiles */,
+				7155CF51A2660B99C6179F3E /* SF_ASCII85Decode.hh in CopyFiles */,
+				AE0FB51F06FF93E9596DC2C9 /* SF_ASCIIHexDecode.hh in CopyFiles */,
+				2D2D799CCA16C1D5548F0CDE /* SF_DCTDecode.hh in CopyFiles */,
+				B64DCB5569FA2BA0BC669B3D /* SF_FlateLzwDecode.hh in CopyFiles */,
+				14C40A2B5222EB186AA864E6 /* SF_RunLengthDecode.hh in CopyFiles */,
+				9ECC169827C5932EEE5A3358 /* SHA2_native.hh in CopyFiles */,
+				5FBD03D3C77926913EC1E669 /* SecureRandomDataProvider.hh in CopyFiles */,
+				9696DA707D5875DB7AC87271 /* Types.h in CopyFiles */,
+				23B69B0229B6C8CC982CDFAD /* Util.hh in CopyFiles */,
+				E749155FD8E8B5489F957B82 /* assert_debug.h in CopyFiles */,
+				73D97C9E6A3B79F88B73AC70 /* assert_test.h in CopyFiles */,
+				340C3FC6559B91F6287F7F9C /* auto_job_c_att.hh in CopyFiles */,
+				2D3B17096CD35F5149AC1104 /* auto_job_c_copy_att.hh in CopyFiles */,
+				28C97C6FF1A816CACA126233 /* auto_job_c_enc.hh in CopyFiles */,
+				7EA3594D2E915C49AFB85F81 /* auto_job_c_global.hh in CopyFiles */,
+				F8E9BA50704116C5C6120594 /* auto_job_c_limits.hh in CopyFiles */,
+				C5C2AF5051DF35261B3D535B /* auto_job_c_main.hh in CopyFiles */,
+				70EADC9A1E2B2D83BD8FFD7A /* auto_job_c_pages.hh in CopyFiles */,
+				02FD920DF7285201D7D43FD2 /* auto_job_c_set_page_labels.hh in CopyFiles */,
+				232F17935FD6439C23353CC0 /* auto_job_c_uo.hh in CopyFiles */,
+				4FD94B3691B607033C2259FE /* auto_job_completion_bash.hh in CopyFiles */,
+				2A0A5A81D663A10103F7E442 /* auto_job_completion_zsh.hh in CopyFiles */,
+				1A393ED85FB2C17597741D60 /* auto_job_decl.hh in CopyFiles */,
+				8D706364395A0C3BE315B880 /* auto_job_help.hh in CopyFiles */,
+				4D8C4D47EC238A31BFAC635B /* auto_job_init.hh in CopyFiles */,
+				C20AB112A6322FBDB0F9ACB7 /* auto_job_json_decl.hh in CopyFiles */,
+				D94F1A0ADFC3818413CD98F9 /* auto_job_json_init.hh in CopyFiles */,
+				EDC2E9B84E7203EBAD3F1A22 /* auto_job_schema.hh in CopyFiles */,
+				5257FA47D1A09B869CE118DB /* bits_functions.hh in CopyFiles */,
+				D3FF1DA17F7FF8BF0515BE0B /* global.hh in CopyFiles */,
+				9AF840CCFF3E96862387E392 /* global_private.hh in CopyFiles */,
+				7468C048D74AF8A394B65C85 /* qpdf-c.h in CopyFiles */,
+				FE60FC45AF58AAB1FEF9D256 /* qpdf-c_impl.hh in CopyFiles */,
+				902366D8093C37A902F7D3BB /* qpdf-config.h in CopyFiles */,
+				C69EDF1A8E9AFE8134CFC3B0 /* qpdfjob-c.h in CopyFiles */,
+				5F67B49349A3E71CAD37C732 /* qpdflogger-c.h in CopyFiles */,
+				FAC63BC89DA95AD53B10879E /* qpdflogger-c_impl.hh in CopyFiles */,
+				04817D47B68A6411ED8653BB /* rijndael.h in CopyFiles */,
+				28DDB54FA06B4F3E23444A2A /* sph_sha2.h in CopyFiles */,
+				4550C70B5E5A2242EE193233 /* sph_types.h in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0051A55D2E01A4C4CD75DFF6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		0113FF97AD4A67E91DF9E128 /* Pl_RC4.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_RC4.hh; sourceTree = "<group>"; };
+		019FCCC4A192A78820B63294 /* CryptoOffice */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CryptoOffice; path = ThirdParty/CryptoOffice; sourceTree = SOURCE_ROOT; };
+		026E81A2A030DC26CA227ED4 /* QPDFNumberTreeObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFNumberTreeObjectHelper.cc; sourceTree = "<group>"; };
+		03BD0C6B19293B540676E4ED /* Pl_Flate.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Flate.cc; sourceTree = "<group>"; };
+		0403E2CEF9B789A2825A14F4 /* ContentNormalizer.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ContentNormalizer.cc; sourceTree = "<group>"; };
+		04BA390DF1D7F09EAD94D403 /* QPDF_Stream.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_Stream.cc; sourceTree = "<group>"; };
+		0628840170360F9276D15B55 /* VmShellPDFiOS-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "VmShellPDFiOS-Bridging-Header.h"; sourceTree = "<group>"; };
+		06BBF7B652486B7A4135760A /* QPDF_objects.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_objects.cc; sourceTree = "<group>"; };
+		0884B72C8BE0516F818A64BA /* Pl_OStream.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_OStream.cc; sourceTree = "<group>"; };
+		09D5E670877787604409169A /* QPDFPageLabelDocumentHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFPageLabelDocumentHelper.cc; sourceTree = "<group>"; };
+		0AAC2037EC61750D5F866CD3 /* Pl_Function.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Function.cc; sourceTree = "<group>"; };
+		0AF946E3BE9C75C3ABB2045C /* QPDF_Dictionary.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_Dictionary.cc; sourceTree = "<group>"; };
+		0B315C365DE478249C0643C0 /* sph_sha2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sph_sha2.h; sourceTree = "<group>"; };
+		0EB6722290E47941434D3392 /* qpdf-c_impl.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = "qpdf-c_impl.hh"; sourceTree = "<group>"; };
+		0FE64CECDB5B305B03306771 /* QPDFParser.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFParser.cc; sourceTree = "<group>"; };
+		10CDB905961B75C0F722CB13 /* QPDFWriter.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFWriter.hh; sourceTree = "<group>"; };
+		1257F76D921058EB2D1355FB /* qpdflogger-c.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "qpdflogger-c.cc"; sourceTree = "<group>"; };
+		1316E0A67CD4BD586C86C1A9 /* Pl_AES_PDF.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_AES_PDF.hh; sourceTree = "<group>"; };
+		13845428F7DBBFF94EF6085E /* Pl_StdioFile.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_StdioFile.hh; sourceTree = "<group>"; };
+		1459BC5D61F6B19A231051E2 /* QPDFAcroFormDocumentHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFAcroFormDocumentHelper.cc; sourceTree = "<group>"; };
+		158871C321153228DB632B18 /* InsecureRandomDataProvider.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = InsecureRandomDataProvider.cc; sourceTree = "<group>"; };
+		16A23D9E9FEADA5540FF4FCA /* global.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = global.hh; sourceTree = "<group>"; };
+		17B41464C924DD08808DA63A /* PDFiumBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFiumBootstrap.swift; sourceTree = "<group>"; };
+		18FA87CFD6139E67D89258A1 /* VMSPDFiumBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VMSPDFiumBridge.m; sourceTree = "<group>"; };
+		19FF85577CF75386999A0FCA /* Pl_String.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_String.cc; sourceTree = "<group>"; };
+		1AF253CF958C9D143A652A7E /* QPDFMatrix.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFMatrix.cc; sourceTree = "<group>"; };
+		1BDD9ECC205FA5AA36845041 /* DocumentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentStore.swift; sourceTree = "<group>"; };
+		1F80F821002FDB0B993BEA9B /* global.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = global.cc; sourceTree = "<group>"; };
+		1FD23020279E7527ADDFE3C7 /* AcroForm.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = AcroForm.hh; sourceTree = "<group>"; };
+		1FFC74898376A31C7FC3070D /* auto_job_json_init.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_json_init.hh; sourceTree = "<group>"; };
+		216D5EE08DC3FF69CCD1C4A6 /* QPDFEFStreamObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFEFStreamObjectHelper.hh; sourceTree = "<group>"; };
+		22240577C595C1E01BF5C2C1 /* Util.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Util.hh; sourceTree = "<group>"; };
+		23BC0C06887B6B9CADCB92BE /* PDFModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFModels.swift; sourceTree = "<group>"; };
+		247F407A34C89A99AB64DF4E /* qpdflogger-c_impl.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = "qpdflogger-c_impl.hh"; sourceTree = "<group>"; };
+		24DB9C74403F24D93CF88803 /* Pl_SHA2.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_SHA2.cc; sourceTree = "<group>"; };
+		24E9EA559FB85D7AF9174EC7 /* CMakeLists.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = CMakeLists.txt; sourceTree = "<group>"; };
+		2524177CE1C0CECB5EEC4F7E /* QPDFStreamFilter.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFStreamFilter.cc; sourceTree = "<group>"; };
+		25451E78A7B403400DD19665 /* VMSQPDFBridge.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = VMSQPDFBridge.mm; sourceTree = "<group>"; };
+		25D738FAEEB1C446CD70FA2F /* BitStream.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = BitStream.cc; sourceTree = "<group>"; };
+		2638C9B53A20E6804AF4FD37 /* Pl_AES_PDF.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_AES_PDF.cc; sourceTree = "<group>"; };
+		274570CD4F463C9B3E4F9676 /* CryptoRandomDataProvider.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = CryptoRandomDataProvider.hh; sourceTree = "<group>"; };
+		278B0C7E7F3D18902B6AC581 /* VMSPDFiumBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VMSPDFiumBridge.h; sourceTree = "<group>"; };
+		27DC25715CCC21CDC22850C8 /* Pl_Buffer.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Buffer.cc; sourceTree = "<group>"; };
+		28178EFD22CE6634E7C82298 /* SwiftDocX */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwiftDocX; path = ThirdParty/SwiftDocX; sourceTree = SOURCE_ROOT; };
+		2919E24844230DC4C499C9DB /* Pl_Discard.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Discard.hh; sourceTree = "<group>"; };
+		2A148C91FC239AFC60D31BE5 /* Pl_Base64.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Base64.cc; sourceTree = "<group>"; };
+		2E8186DA9EE9E5D8F3073184 /* QPDF_Name.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDF_Name.hh; sourceTree = "<group>"; };
+		318218AA6DA8161D68EFF1C1 /* QPDFObject.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFObject.cc; sourceTree = "<group>"; };
+		3182CED5655B44E475647A91 /* QPDFFileSpecObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFFileSpecObjectHelper.cc; sourceTree = "<group>"; };
+		32330A2395548208174CAE7F /* sha2big.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sha2big.c; sourceTree = "<group>"; };
+		32EB142F10E30DDEA1F50AAF /* auto_job_c_global.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_global.hh; sourceTree = "<group>"; };
+		32F91CB8638764D92D45CE8B /* SF_DCTDecode.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SF_DCTDecode.hh; sourceTree = "<group>"; };
+		33D31F1BEBB1FF2E785B051F /* QPDFWriter.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFWriter.cc; sourceTree = "<group>"; };
+		34234BC502EC4663D744C604 /* QPDFObjectHandle.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFObjectHandle.cc; sourceTree = "<group>"; };
+		34E820A01E52A41E88070D2C /* auto_job_c_copy_att.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_copy_att.hh; sourceTree = "<group>"; };
+		36479F8279C83B763C7BD863 /* Pl_Base64.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Base64.hh; sourceTree = "<group>"; };
+		381FB260D7C1215A19F83C46 /* QPDFSystemError.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFSystemError.hh; sourceTree = "<group>"; };
+		38B73B68903629B33D1DF469 /* Pl_LZWDecoder.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_LZWDecoder.hh; sourceTree = "<group>"; };
+		3954514055E866C9EC4CF9D4 /* AES_PDF_native.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AES_PDF_native.cc; sourceTree = "<group>"; };
+		39AF1157D5D22A03EF4D06B7 /* QPDFCrypto_native.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFCrypto_native.hh; sourceTree = "<group>"; };
+		39D047A131AEC32D1F287264 /* QPDFNameTreeObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFNameTreeObjectHelper.cc; sourceTree = "<group>"; };
+		3A6B5094B4F7371A72C09B43 /* UniversalConversionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalConversionService.swift; sourceTree = "<group>"; };
+		3B7E9E87FB5218BC4EE3742F /* Pipeline_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pipeline_private.hh; sourceTree = "<group>"; };
+		3B95A8C5071D2B822B6BD2AC /* qpdf-c.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "qpdf-c.h"; sourceTree = "<group>"; };
+		3C07928B709EF024DE3503B2 /* IOSNativeConversionSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSNativeConversionSmokeTests.swift; sourceTree = "<group>"; };
+		3C48CA462F5CBA9AE5A88ED7 /* bits_functions.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = bits_functions.hh; sourceTree = "<group>"; };
+		3D0CA64322CC50C2967C1617 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3DB0FFF3D67AEBF8637F0EAD /* ClosedFileInputSource.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ClosedFileInputSource.cc; sourceTree = "<group>"; };
+		3E978F44D3E246BA2D62B1A1 /* PDFium */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PDFium; path = ThirdParty/PDFium; sourceTree = SOURCE_ROOT; };
+		3EAEFB235637E33447AE3500 /* MD5_native.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = MD5_native.cc; sourceTree = "<group>"; };
+		3ED8568D5B7448B911019472 /* Pl_ASCIIHexDecoder.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_ASCIIHexDecoder.cc; sourceTree = "<group>"; };
+		3F22A74C513A55E11405B5BC /* CryptoRandomDataProvider.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = CryptoRandomDataProvider.cc; sourceTree = "<group>"; };
+		40653F8AF89F775A8DAA23F3 /* MD5_native.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MD5_native.hh; sourceTree = "<group>"; };
+		408A09C718A7BB1FFA507ABB /* SecureRandomDataProvider.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SecureRandomDataProvider.hh; sourceTree = "<group>"; };
+		41ED5DC086241B4E53A77B51 /* Constants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Constants.h; sourceTree = "<group>"; };
+		43F23624084FF1B1F3DA36A3 /* ResourceFinder.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ResourceFinder.hh; sourceTree = "<group>"; };
+		44A805E97BD9F38A22B601D0 /* RC4_native.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = RC4_native.hh; sourceTree = "<group>"; };
+		45B867DB9F83A6637CC092C2 /* QPDFOutlineDocumentHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFOutlineDocumentHelper.cc; sourceTree = "<group>"; };
+		4641031BF78FCF0B899BA706 /* qpdf-config.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "qpdf-config.h"; sourceTree = "<group>"; };
+		46547EFF3F5E055305BBB454 /* Pl_PNGFilter.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_PNGFilter.cc; sourceTree = "<group>"; };
+		4802012D60FC31173CF63A2B /* ToolViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolViews.swift; sourceTree = "<group>"; };
+		484E146338608A089E26FAC8 /* QIntC.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QIntC.hh; sourceTree = "<group>"; };
+		489059C689B50720BF0CECBD /* Pl_LZWDecoder.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_LZWDecoder.cc; sourceTree = "<group>"; };
+		490BE71C04153C08303C5123 /* SF_ASCIIHexDecode.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SF_ASCIIHexDecode.hh; sourceTree = "<group>"; };
+		4951BE00B62C328BC1015F26 /* Pipeline.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pipeline.cc; sourceTree = "<group>"; };
+		49769BEDC2E3F5C516A50342 /* PDFVersion.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = PDFVersion.hh; sourceTree = "<group>"; };
+		4C676E90458C83E6BC22B094 /* QTC.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QTC.hh; sourceTree = "<group>"; };
+		4D13C4A196A314E0E602279A /* InputSource.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = InputSource.cc; sourceTree = "<group>"; };
+		4F184C56B8F02F5EB9DC3636 /* QPDFSystemError.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFSystemError.cc; sourceTree = "<group>"; };
+		5060D2B356B55BF7F3A37E8E /* Pl_Flate.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Flate.hh; sourceTree = "<group>"; };
+		50762E488E4E08A2EFF1570B /* SF_RunLengthDecode.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SF_RunLengthDecode.hh; sourceTree = "<group>"; };
+		509DAC4D7B6D77D6212C1E45 /* XMLCoder */ = {isa = PBXFileReference; lastKnownFileType = folder; name = XMLCoder; path = ThirdParty/XMLCoder; sourceTree = SOURCE_ROOT; };
+		50B0430EA5657A7F420D4299 /* qpdfjob-c.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "qpdfjob-c.cc"; sourceTree = "<group>"; };
+		50D5C121D7C511A8C4C023AF /* Pl_Discard.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Discard.cc; sourceTree = "<group>"; };
+		529CACA78C9A556D4184DC83 /* QPDFExc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFExc.cc; sourceTree = "<group>"; };
+		53B369CF6A48FAE1CE6882ED /* Pl_MD5.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_MD5.hh; sourceTree = "<group>"; };
+		54FC87002719F41A955231EB /* QUtil.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QUtil.hh; sourceTree = "<group>"; };
+		579BC1E7DFFF34B3554601BC /* QPDFLogger.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFLogger.cc; sourceTree = "<group>"; };
+		57F42E9D6DFE6E32BA4B22E8 /* QPDFJob_json.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFJob_json.cc; sourceTree = "<group>"; };
+		595A6D4C78D1C3EBAAE29DD4 /* rijndael.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rijndael.cc; sourceTree = "<group>"; };
+		59753BE1573263BAF20AB060 /* QPDF_linearization.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_linearization.cc; sourceTree = "<group>"; };
+		5B7D52CEED20431E336185BA /* SF_FlateLzwDecode.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SF_FlateLzwDecode.hh; sourceTree = "<group>"; };
+		5F03A68DF22A50D0D1942415 /* auto_job_json_decl.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_json_decl.hh; sourceTree = "<group>"; };
+		5FFC43615DBEFA5B7C898692 /* QPDFLogger.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFLogger.hh; sourceTree = "<group>"; };
+		606E6E69C926CC43EC06D8E2 /* AppStore.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = AppStore.xcconfig; sourceTree = "<group>"; };
+		6325FE0C77113CAD76E4A9FE /* BatchConversionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatchConversionService.swift; sourceTree = "<group>"; };
+		654BF8161607544AAD56A7BF /* ObjTable.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ObjTable.hh; sourceTree = "<group>"; };
+		655B564AE5023364EDCAF3C2 /* JSONHandler.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = JSONHandler.hh; sourceTree = "<group>"; };
+		6830F18C39790A2B7E301ECD /* QPDFEmbeddedFileDocumentHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFEmbeddedFileDocumentHelper.cc; sourceTree = "<group>"; };
+		695459E181079ACCDE5F02BA /* sph_types.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sph_types.h; sourceTree = "<group>"; };
+		6A595EA4636F04F8A6867E4B /* QPDFMatrix.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFMatrix.hh; sourceTree = "<group>"; };
+		6D3EB4B9E3D7924668777754 /* ObjectHandle.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ObjectHandle.hh; sourceTree = "<group>"; };
+		6D47E225212B16BC74DC5DA7 /* JSONHandler.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = JSONHandler.cc; sourceTree = "<group>"; };
+		6E5A44BA02814FB79B0444C8 /* QPDFParser.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFParser.hh; sourceTree = "<group>"; };
+		6ECD135BB81AB7D07060651C /* Pl_Concatenate.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Concatenate.hh; sourceTree = "<group>"; };
+		710313621C820824DDCFD74C /* auto_job_c_pages.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_pages.hh; sourceTree = "<group>"; };
+		72F85FFD176742604980C736 /* NNTree.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = NNTree.cc; sourceTree = "<group>"; };
+		7374D9E92D507297295E785D /* InsecureRandomDataProvider.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = InsecureRandomDataProvider.hh; sourceTree = "<group>"; };
+		767E39E25379C33C6E44FC39 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		7695F7A9BEC158594DB272C7 /* BufferInputSource.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = BufferInputSource.hh; sourceTree = "<group>"; };
+		77FFDDF3511EE2985B97D508 /* qpdfjob-c.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "qpdfjob-c.h"; sourceTree = "<group>"; };
+		786DA73F0D76880958636C5A /* InputSource.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = InputSource.hh; sourceTree = "<group>"; };
+		78D9A4358168F2331A81FCF1 /* sha2.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sha2.c; sourceTree = "<group>"; };
+		793445A2CA62EDF1C7181BCE /* SecureRandomDataProvider.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SecureRandomDataProvider.cc; sourceTree = "<group>"; };
+		79E09A46EB72FF4BCDA5B5B3 /* Pl_Buffer.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Buffer.hh; sourceTree = "<group>"; };
+		7A97E5891EE06C62645AE2B3 /* Types.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Types.h; sourceTree = "<group>"; };
+		7AD93F2E2694D4657C3EF958 /* QPDFUsage.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFUsage.hh; sourceTree = "<group>"; };
+		7B8074B9E4C3FA0BDA03D03B /* QPDFDocumentHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFDocumentHelper.hh; sourceTree = "<group>"; };
+		7BF8256FA44E324E192C670D /* QPDFObject_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFObject_private.hh; sourceTree = "<group>"; };
+		7CCF4C662198939319A41E5E /* QPDFPageDocumentHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFPageDocumentHelper.hh; sourceTree = "<group>"; };
+		7D051D643B2C7640071F0DE4 /* PDFOperations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFOperations.swift; sourceTree = "<group>"; };
+		7DC499B55D0CF2EE84DF8C5C /* PDFVersion.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = PDFVersion.cc; sourceTree = "<group>"; };
+		7DC58A954FE3558BE4FEFAEE /* QPDFDocumentHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFDocumentHelper.cc; sourceTree = "<group>"; };
+		7E2D20C166FD80C580D0A599 /* Pl_ASCII85Decoder.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_ASCII85Decoder.cc; sourceTree = "<group>"; };
+		7FEB41573158A77BCB29391C /* qpdflogger-c.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "qpdflogger-c.h"; sourceTree = "<group>"; };
+		801D4CEF96A74C7FA269AAB5 /* OffsetInputSource.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = OffsetInputSource.hh; sourceTree = "<group>"; };
+		81C0B1833C1C176B0FBD1F4F /* FileInputSource.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = FileInputSource.hh; sourceTree = "<group>"; };
+		838F1A8929041F7A8DBFB4A4 /* QPDFJob_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFJob_private.hh; sourceTree = "<group>"; };
+		848ADA0AD53DC4B21188B16E /* Pl_RC4.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_RC4.cc; sourceTree = "<group>"; };
+		852D533BCF5ED679162AF13F /* Pl_SHA2.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_SHA2.hh; sourceTree = "<group>"; };
+		861A2444766717E995D3F56F /* Pl_PNGFilter.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_PNGFilter.hh; sourceTree = "<group>"; };
+		880B0F1EF24424EF3CD51423 /* xlsxwriter.swift */ = {isa = PBXFileReference; lastKnownFileType = folder; name = xlsxwriter.swift; path = ThirdParty/xlsxwriter.swift; sourceTree = SOURCE_ROOT; };
+		8828A66D4D038788FC16D2BD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		885774D546132C0E56606AB3 /* QPDF.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDF.hh; sourceTree = "<group>"; };
+		88CE85A2BA69D3B25715E67F /* AppIconSource.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AppIconSource.png; sourceTree = "<group>"; };
+		88EE756866A18CF95FE18E2E /* auto_job_c_set_page_labels.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_set_page_labels.hh; sourceTree = "<group>"; };
+		89198E2328FB4B2ED0ADF151 /* QPDFFormFieldObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFFormFieldObjectHelper.cc; sourceTree = "<group>"; };
+		8AE7C8953692AC8EB6AB001C /* VmShellPDF-iOSTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "VmShellPDF-iOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C7DA2BDAA15A3B66DB5F907 /* QPDFCrypto_gnutls.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFCrypto_gnutls.hh; sourceTree = "<group>"; };
+		8D1FA8A6E972542F1E3084DB /* Pl_TIFFPredictor.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_TIFFPredictor.cc; sourceTree = "<group>"; };
+		8D45D68E67CD406012559760 /* RC4_native.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RC4_native.cc; sourceTree = "<group>"; };
+		8D7E0B8BD372C19006691E9F /* SF_ASCII85Decode.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SF_ASCII85Decode.hh; sourceTree = "<group>"; };
+		8EC3D301685518BC3E09986B /* QPDFEmbeddedFileDocumentHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFEmbeddedFileDocumentHelper.hh; sourceTree = "<group>"; };
+		8F4AC24F3E6BA99ADA2D4BC6 /* SHA2_native.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SHA2_native.hh; sourceTree = "<group>"; };
+		920778684655BFC1B3B575EA /* QPDFArgParser.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFArgParser.cc; sourceTree = "<group>"; };
+		9255449EDF732C97494DFDD6 /* PointerHolder.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = PointerHolder.hh; sourceTree = "<group>"; };
+		928C1931A912BFEB0E5BF189 /* VmShellPDF-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "VmShellPDF-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		934F9F18D9EC5E33F735DD01 /* QPDF_json.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_json.cc; sourceTree = "<group>"; };
+		93E94D668F483B9868B22FF7 /* QPDFTokenizer.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFTokenizer.cc; sourceTree = "<group>"; };
+		96FB147006F0CD1B391AA3A1 /* auto_job_schema.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_schema.hh; sourceTree = "<group>"; };
+		98A02F1563EF4CB0C907B64B /* QPDFOutlineDocumentHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFOutlineDocumentHelper.hh; sourceTree = "<group>"; };
+		98CBC43C320D6E67E18F4020 /* qpdf-c.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "qpdf-c.cc"; sourceTree = "<group>"; };
+		99B6339936770E3A27F899C4 /* ZIPFoundation */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ZIPFoundation; path = ThirdParty/ZIPFoundation; sourceTree = SOURCE_ROOT; };
+		99CD826CE5C1CA07D9F7306F /* QPDF_Array.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_Array.cc; sourceTree = "<group>"; };
+		99FFB3DB0E32F740878F10DE /* QTC.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QTC.cc; sourceTree = "<group>"; };
+		9A13E251D571B3BDAC06F310 /* QPDFJob_config.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFJob_config.cc; sourceTree = "<group>"; };
+		9A9C147E45C8B80E82C70B60 /* AES_PDF_native.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = AES_PDF_native.hh; sourceTree = "<group>"; };
+		9AB9B6578F6DAA2591662269 /* CoreXLSX */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CoreXLSX; path = ThirdParty/CoreXLSX; sourceTree = SOURCE_ROOT; };
+		9B42633D019FE6FCC975A74E /* EngineRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineRegistry.swift; sourceTree = "<group>"; };
+		9BB8ADCE431CFFF33C2331DD /* RC4.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = RC4.hh; sourceTree = "<group>"; };
+		9C2A8C8336D267DB41FF6EA0 /* QPDFCryptoImpl.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFCryptoImpl.hh; sourceTree = "<group>"; };
+		9C34C0A946BF506221C4CC23 /* auto_job_c_main.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_main.hh; sourceTree = "<group>"; };
+		9D1A5055718DC47661F17A6B /* QPDFObjectHandle_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFObjectHandle_private.hh; sourceTree = "<group>"; };
+		9E3373146ACFB958DF28B033 /* QPDFCrypto_native.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFCrypto_native.cc; sourceTree = "<group>"; };
+		9EAF6E0009AD8A1AB7D49640 /* QPDFAnnotationObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFAnnotationObjectHelper.cc; sourceTree = "<group>"; };
+		9EC15B85203810755C566D43 /* MD5.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MD5.hh; sourceTree = "<group>"; };
+		9F3E7282172A7700842D488C /* QPDFUsage.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFUsage.cc; sourceTree = "<group>"; };
+		A1B34C5B475241C0F74E7487 /* QPDFOutlineObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFOutlineObjectHelper.hh; sourceTree = "<group>"; };
+		A1BF6B6444F4BC393F8AB86D /* QPDF_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDF_private.hh; sourceTree = "<group>"; };
+		A269CF0CB2450C56040F3D32 /* QPDFCryptoProvider.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFCryptoProvider.cc; sourceTree = "<group>"; };
+		A331D5C9A5D2E9C662FB3799 /* QPDFJob.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFJob.hh; sourceTree = "<group>"; };
+		A37C2BB967CB2FD07559AEE3 /* QPDFStreamFilter.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFStreamFilter.hh; sourceTree = "<group>"; };
+		A62AD05162D4B80AD9059DFC /* QPDFArgParser.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFArgParser.hh; sourceTree = "<group>"; };
+		A677D1D6154DBAF346471C6A /* QPDFPageLabelDocumentHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFPageLabelDocumentHelper.hh; sourceTree = "<group>"; };
+		A6B242E476F36F22372E6FA5 /* ProfessionalToolViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalToolViews.swift; sourceTree = "<group>"; };
+		A7F8FC459CC9BAC1C57AA8A9 /* QPDFFileSpecObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFFileSpecObjectHelper.hh; sourceTree = "<group>"; };
+		A8AC9C15631D14F509578C08 /* ResourceFinder.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ResourceFinder.cc; sourceTree = "<group>"; };
+		A9D432E7731D21168565A8FF /* VmShellPDFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VmShellPDFApp.swift; sourceTree = "<group>"; };
+		ABD8C104BAF694D3A8B371D5 /* Buffer.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Buffer.cc; sourceTree = "<group>"; };
+		AC8190763877F34718FFCCA0 /* MD5.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = MD5.cc; sourceTree = "<group>"; };
+		AD5FD96E3C60C6955FD0627F /* rijndael.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = rijndael.h; sourceTree = "<group>"; };
+		AE115E24969AD5CE9792B6B8 /* QPDFPageObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFPageObjectHelper.hh; sourceTree = "<group>"; };
+		AE3810FFE2826462E06ABB3B /* StorageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageManager.swift; sourceTree = "<group>"; };
+		AE4AFBC6D74833C58ABF98CD /* QPDFFormFieldObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFFormFieldObjectHelper.hh; sourceTree = "<group>"; };
+		AEDB0A200027F6494EA89495 /* QPDFOutlineObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFOutlineObjectHelper.cc; sourceTree = "<group>"; };
+		AF676780077B5776EB91A1D5 /* QUtil.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QUtil.cc; sourceTree = "<group>"; };
+		B09028B88CABC627BD36CB45 /* assert_test.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = assert_test.h; sourceTree = "<group>"; };
+		B16E2950EDD43422F6FE7699 /* QPDFTokenizer_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFTokenizer_private.hh; sourceTree = "<group>"; };
+		B1799981C872BE09C5D2285A /* Pl_Count.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Count.cc; sourceTree = "<group>"; };
+		B1BD3E2BC96A4322C5E2106D /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		B4C61F913BD556E1B81AA8B8 /* global_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = global_private.hh; sourceTree = "<group>"; };
+		B4D02A7C89811306C1FA100B /* BitStream.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = BitStream.hh; sourceTree = "<group>"; };
+		B59830B682BC7B0905630AD7 /* libQPDFiOSStatic.a */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = archive.ar; path = libQPDFiOSStatic.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5D4522C17CC8C3806F465D8 /* QPDFCryptoProvider.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFCryptoProvider.hh; sourceTree = "<group>"; };
+		B61E58C6A464912106C00DB1 /* Pl_RunLength.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_RunLength.hh; sourceTree = "<group>"; };
+		B661EA7F4A50D1EEBDB14503 /* QPDFAcroFormDocumentHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFAcroFormDocumentHelper.hh; sourceTree = "<group>"; };
+		B7ECD71288BC6B594D99D3C2 /* qpdf-config.h.in */ = {isa = PBXFileReference; path = "qpdf-config.h.in"; sourceTree = "<group>"; };
+		B9C89389C1A7E688A05B9DE7 /* Pl_Count.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Count.hh; sourceTree = "<group>"; };
+		BBA168F3FD711CDA0BC608EF /* QPDFNumberTreeObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFNumberTreeObjectHelper.hh; sourceTree = "<group>"; };
+		BBE46BE580AF6C092CC2289B /* NNTree.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NNTree.hh; sourceTree = "<group>"; };
+		BCDD4D704314DC6F1E955DF8 /* QPDFObjectHandle.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFObjectHandle.hh; sourceTree = "<group>"; };
+		BD0689732DA231BB0D85A6A0 /* QPDFCrypto_openssl.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFCrypto_openssl.hh; sourceTree = "<group>"; };
+		BD2973D98AC72603AAB4D9CF /* QPDFJob_argv.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFJob_argv.cc; sourceTree = "<group>"; };
+		BD4EE07FAC8DFEF92C3116E2 /* Pl_OStream.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_OStream.hh; sourceTree = "<group>"; };
+		C099BB6EA409248464C0829B /* Pl_ASCIIHexDecoder.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_ASCIIHexDecoder.hh; sourceTree = "<group>"; };
+		C0A903A2BC2387DEA1FB879E /* QPDFObjGen.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFObjGen.hh; sourceTree = "<group>"; };
+		C11B0FF79DC857333A8444A6 /* DLL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DLL.h; sourceTree = "<group>"; };
+		C13F93435525ED083C0ADA52 /* Buffer.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Buffer.hh; sourceTree = "<group>"; };
+		C38E46926D938340003F5173 /* Pl_QPDFTokenizer.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_QPDFTokenizer.cc; sourceTree = "<group>"; };
+		C3D3B58BC0EE8E6368B682C1 /* BufferInputSource.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = BufferInputSource.cc; sourceTree = "<group>"; };
+		C799F4B68E76BFD0AC2AB78C /* BitWriter.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = BitWriter.cc; sourceTree = "<group>"; };
+		C96BF2820C75A7B8E3978F52 /* Pl_StdioFile.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_StdioFile.cc; sourceTree = "<group>"; };
+		C98388591AD314A739E788CE /* auto_job_c_enc.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_enc.hh; sourceTree = "<group>"; };
+		CA9BC585BEE8E16F4CF6C2B2 /* SF_FlateLzwDecode.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SF_FlateLzwDecode.cc; sourceTree = "<group>"; };
+		CBB13D8C0F0F935745155830 /* JSON.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = JSON.hh; sourceTree = "<group>"; };
+		CC058662168858AA60FDFA29 /* BitWriter.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = BitWriter.hh; sourceTree = "<group>"; };
+		CC203A32950D78F700B1989B /* Pl_Function.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_Function.hh; sourceTree = "<group>"; };
+		CDFC43DA81C3F39845355DA0 /* auto_job_c_uo.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_uo.hh; sourceTree = "<group>"; };
+		CE4F253F822A5F9B0AC22ADE /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		CE65C93034510FF48D015696 /* auto_job_c_limits.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_limits.hh; sourceTree = "<group>"; };
+		CF1910609D85C19B12731AA6 /* QPDFJob.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFJob.cc; sourceTree = "<group>"; };
+		CF93E8FFD6BB949DAC81FC8A /* QPDF.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF.cc; sourceTree = "<group>"; };
+		D08B56A28233CB9CE22612DF /* QPDFWriter_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFWriter_private.hh; sourceTree = "<group>"; };
+		D1350812908377AE26860922 /* RandomDataProvider.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = RandomDataProvider.hh; sourceTree = "<group>"; };
+		D1FB62628F85CDAE0E0B9A3C /* Pl_ASCII85Decoder.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_ASCII85Decoder.hh; sourceTree = "<group>"; };
+		D3CFF629795C1C33BD949A3E /* IOSLocalDocumentEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSLocalDocumentEngine.swift; sourceTree = "<group>"; };
+		D4AE21F49D212F59BE465A30 /* QPDF_pages.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_pages.cc; sourceTree = "<group>"; };
+		D4CE231374A1F6F0EE9AFA71 /* Pl_RunLength.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_RunLength.cc; sourceTree = "<group>"; };
+		D55848AA9E4FA30BD1FA13FF /* ClosedFileInputSource.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ClosedFileInputSource.hh; sourceTree = "<group>"; };
+		D5858554A09784D2F45D7552 /* QPDFPageObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFPageObjectHelper.cc; sourceTree = "<group>"; };
+		D59846D14AC51263F8A8CA31 /* JSON_writer.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = JSON_writer.hh; sourceTree = "<group>"; };
+		D5A2A105BE2DA9B40A12208A /* ContentNormalizer.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ContentNormalizer.hh; sourceTree = "<group>"; };
+		D6AA7250AE8198F7440FFB70 /* InputSource_private.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = InputSource_private.hh; sourceTree = "<group>"; };
+		D99C2E23F8C3FAF6517B639D /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		D9C10C0052ABAEEC013E4CED /* VmShellPDF-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "VmShellPDF-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC8161AB6C4B13F12D9CEAFE /* RC4.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RC4.cc; sourceTree = "<group>"; };
+		DD12E976C0AD7484AF5DCCB4 /* QPDFNameTreeObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFNameTreeObjectHelper.hh; sourceTree = "<group>"; };
+		DD18A87BE012F429D01F75C1 /* QPDFEFStreamObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFEFStreamObjectHelper.cc; sourceTree = "<group>"; };
+		DD6570546472041224AD8580 /* QPDFObject.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFObject.hh; sourceTree = "<group>"; };
+		DEA7D70B1D19B9B5B4A006DB /* Pl_String.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_String.hh; sourceTree = "<group>"; };
+		DEF5E2470943502CA38F1AD8 /* AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
+		DF133E429A85FA64BD54F040 /* JSON.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = JSON.cc; sourceTree = "<group>"; };
+		E08D0645ABA5E114B6246961 /* QPDFObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFObjectHelper.hh; sourceTree = "<group>"; };
+		E11A7CA1FD62C7F187DE3E48 /* OffsetInputSource.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = OffsetInputSource.cc; sourceTree = "<group>"; };
+		E31620BAB9971A6B8368925A /* VMSQPDFBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VMSQPDFBridge.h; sourceTree = "<group>"; };
+		E411D7E3DA8B0FB5FFE3FDC1 /* FileInputSource.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = FileInputSource.cc; sourceTree = "<group>"; };
+		E4FBA87A5EC48E243EB3D52F /* QPDFAnnotationObjectHelper.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFAnnotationObjectHelper.hh; sourceTree = "<group>"; };
+		E5F7EF0C0408F5A45BD36904 /* Pl_QPDFTokenizer.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_QPDFTokenizer.hh; sourceTree = "<group>"; };
+		E6818CC76D8AEE8799959514 /* VmShellPDFiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VmShellPDFiOSApp.swift; sourceTree = "<group>"; };
+		E809227ED80CB87F9145C225 /* auto_job_help.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_help.hh; sourceTree = "<group>"; };
+		E87A0ACB3FB08BC59DFA89D6 /* QPDFObjectHelper.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDFObjectHelper.cc; sourceTree = "<group>"; };
+		ED3C25D98CD5D9E93481407E /* auto_job_init.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_init.hh; sourceTree = "<group>"; };
+		EDE282335F01D69F6506E87C /* assert_debug.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = assert_debug.h; sourceTree = "<group>"; };
+		EEDD9E59F35FF4DE337B23A9 /* Pl_DCT.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_DCT.hh; sourceTree = "<group>"; };
+		F0C41C9D2F839E04CD1FE820 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		F136509DC45FD794D955A804 /* auto_job_c_att.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_c_att.hh; sourceTree = "<group>"; };
+		F21EBFCC4EEC642273741F87 /* Pl_TIFFPredictor.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pl_TIFFPredictor.hh; sourceTree = "<group>"; };
+		F329802B47A70EE10A5917DB /* QPDFTokenizer.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFTokenizer.hh; sourceTree = "<group>"; };
+		F3A255512BB29DEFE91E18E1 /* auto_job_completion_bash.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_completion_bash.hh; sourceTree = "<group>"; };
+		F43A8FCC6483AB815C3A1393 /* QPDF_String.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_String.cc; sourceTree = "<group>"; };
+		F74B569F19842723F38237CB /* Pipeline.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Pipeline.hh; sourceTree = "<group>"; };
+		F7A2215A8A71E3C265FB1E48 /* Pl_Concatenate.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Pl_Concatenate.cc; sourceTree = "<group>"; };
+		F94A4F75B07453BF36DC130D /* QPDFXRefEntry.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFXRefEntry.hh; sourceTree = "<group>"; };
+		FA7B8AD1094FA3758BDA6EE0 /* auto_job_completion_zsh.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_completion_zsh.hh; sourceTree = "<group>"; };
+		FB3DEF34A0B763D1548E205F /* SHA2_native.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SHA2_native.cc; sourceTree = "<group>"; };
+		FB747FBEF28390B7B38F2622 /* QPDFExc.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QPDFExc.hh; sourceTree = "<group>"; };
+		FCD2825A9F2C348D1A983D09 /* QPDF_encryption.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QPDF_encryption.cc; sourceTree = "<group>"; };
+		FCEB61C13BBA429930C6F5F3 /* ProfessionalPDFService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalPDFService.swift; sourceTree = "<group>"; };
+		FE8C0C14D705272D7F39EDC1 /* auto_job_decl.hh */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = auto_job_decl.hh; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1A5A98D4C164BD0921C0E27 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2A5BA98BCFB2CF2B06F69B5 /* ZIPFoundation in Frameworks */,
+				98FE9675C63E16E99122EAB3 /* XMLCoder in Frameworks */,
+				D7A1ACFB2F7490BC08C44732 /* CoreXLSX in Frameworks */,
+				E6A382153A2D422A6E639CC3 /* CryptoOffice in Frameworks */,
+				524F4F0D3A45B5E09F244C3B /* SwiftDocX in Frameworks */,
+				C636E9E0B0C72F8819B89489 /* xlsxwriter in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9221FCD3248BA7FEBC5DEAB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7A5E4465A203E2A42D697B4 /* libQPDFiOSStatic.a in Frameworks */,
+				CD73533E9BB4C82D60E4841D /* ZIPFoundation in Frameworks */,
+				507C61AFEE61093B7AAB3200 /* XMLCoder in Frameworks */,
+				FD92053CCED3C7CB2573E902 /* CoreXLSX in Frameworks */,
+				5BDA17C353C6508534E4726C /* CryptoOffice in Frameworks */,
+				021A0BC1E4F98E702B348114 /* SwiftDocX in Frameworks */,
+				783301EB6DBBF9594B795CF3 /* xlsxwriter in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A3755E1A687330B1E2DDCD4 /* VmShellPDFiOS */ = {
+			isa = PBXGroup;
+			children = (
+				D3CFF629795C1C33BD949A3E /* IOSLocalDocumentEngine.swift */,
+				17B41464C924DD08808DA63A /* PDFiumBootstrap.swift */,
+				0628840170360F9276D15B55 /* VmShellPDFiOS-Bridging-Header.h */,
+				E6818CC76D8AEE8799959514 /* VmShellPDFiOSApp.swift */,
+				D48FEFB7BD26EA610D3F8BF1 /* NativeBridge */,
+			);
+			name = VmShellPDFiOS;
+			path = Sources/VmShellPDFiOS;
+			sourceTree = "<group>";
+		};
+		2F076D8F25ECD0CC5727FA7C /* VmShellPDF */ = {
+			isa = PBXGroup;
+			children = (
+				CE4F253F822A5F9B0AC22ADE /* AboutView.swift */,
+				DEF5E2470943502CA38F1AD8 /* AppShortcuts.swift */,
+				6325FE0C77113CAD76E4A9FE /* BatchConversionService.swift */,
+				8828A66D4D038788FC16D2BD /* ContentView.swift */,
+				D99C2E23F8C3FAF6517B639D /* DesignSystem.swift */,
+				1BDD9ECC205FA5AA36845041 /* DocumentStore.swift */,
+				9B42633D019FE6FCC975A74E /* EngineRegistry.swift */,
+				B1BD3E2BC96A4322C5E2106D /* Localization.swift */,
+				23BC0C06887B6B9CADCB92BE /* PDFModels.swift */,
+				7D051D643B2C7640071F0DE4 /* PDFOperations.swift */,
+				FCEB61C13BBA429930C6F5F3 /* ProfessionalPDFService.swift */,
+				A6B242E476F36F22372E6FA5 /* ProfessionalToolViews.swift */,
+				767E39E25379C33C6E44FC39 /* Settings.swift */,
+				3D0CA64322CC50C2967C1617 /* SettingsView.swift */,
+				AE3810FFE2826462E06ABB3B /* StorageManager.swift */,
+				4802012D60FC31173CF63A2B /* ToolViews.swift */,
+				3A6B5094B4F7371A72C09B43 /* UniversalConversionService.swift */,
+				A9D432E7731D21168565A8FF /* VmShellPDFApp.swift */,
+				9FC02E05E490E5E3B8E2E818 /* Resources */,
+			);
+			name = VmShellPDF;
+			path = Sources/VmShellPDF;
+			sourceTree = "<group>";
+		};
+		35D26BAF920C9953F101DC73 /* libqpdf */ = {
+			isa = PBXGroup;
+			children = (
+				3954514055E866C9EC4CF9D4 /* AES_PDF_native.cc */,
+				25D738FAEEB1C446CD70FA2F /* BitStream.cc */,
+				C799F4B68E76BFD0AC2AB78C /* BitWriter.cc */,
+				ABD8C104BAF694D3A8B371D5 /* Buffer.cc */,
+				C3D3B58BC0EE8E6368B682C1 /* BufferInputSource.cc */,
+				3DB0FFF3D67AEBF8637F0EAD /* ClosedFileInputSource.cc */,
+				0403E2CEF9B789A2825A14F4 /* ContentNormalizer.cc */,
+				3F22A74C513A55E11405B5BC /* CryptoRandomDataProvider.cc */,
+				E411D7E3DA8B0FB5FFE3FDC1 /* FileInputSource.cc */,
+				1F80F821002FDB0B993BEA9B /* global.cc */,
+				4D13C4A196A314E0E602279A /* InputSource.cc */,
+				158871C321153228DB632B18 /* InsecureRandomDataProvider.cc */,
+				DF133E429A85FA64BD54F040 /* JSON.cc */,
+				6D47E225212B16BC74DC5DA7 /* JSONHandler.cc */,
+				3EAEFB235637E33447AE3500 /* MD5_native.cc */,
+				AC8190763877F34718FFCCA0 /* MD5.cc */,
+				72F85FFD176742604980C736 /* NNTree.cc */,
+				E11A7CA1FD62C7F187DE3E48 /* OffsetInputSource.cc */,
+				7DC499B55D0CF2EE84DF8C5C /* PDFVersion.cc */,
+				4951BE00B62C328BC1015F26 /* Pipeline.cc */,
+				2638C9B53A20E6804AF4FD37 /* Pl_AES_PDF.cc */,
+				7E2D20C166FD80C580D0A599 /* Pl_ASCII85Decoder.cc */,
+				3ED8568D5B7448B911019472 /* Pl_ASCIIHexDecoder.cc */,
+				2A148C91FC239AFC60D31BE5 /* Pl_Base64.cc */,
+				27DC25715CCC21CDC22850C8 /* Pl_Buffer.cc */,
+				F7A2215A8A71E3C265FB1E48 /* Pl_Concatenate.cc */,
+				B1799981C872BE09C5D2285A /* Pl_Count.cc */,
+				50D5C121D7C511A8C4C023AF /* Pl_Discard.cc */,
+				03BD0C6B19293B540676E4ED /* Pl_Flate.cc */,
+				0AAC2037EC61750D5F866CD3 /* Pl_Function.cc */,
+				489059C689B50720BF0CECBD /* Pl_LZWDecoder.cc */,
+				0884B72C8BE0516F818A64BA /* Pl_OStream.cc */,
+				46547EFF3F5E055305BBB454 /* Pl_PNGFilter.cc */,
+				C38E46926D938340003F5173 /* Pl_QPDFTokenizer.cc */,
+				848ADA0AD53DC4B21188B16E /* Pl_RC4.cc */,
+				D4CE231374A1F6F0EE9AFA71 /* Pl_RunLength.cc */,
+				24DB9C74403F24D93CF88803 /* Pl_SHA2.cc */,
+				C96BF2820C75A7B8E3978F52 /* Pl_StdioFile.cc */,
+				19FF85577CF75386999A0FCA /* Pl_String.cc */,
+				8D1FA8A6E972542F1E3084DB /* Pl_TIFFPredictor.cc */,
+				99CD826CE5C1CA07D9F7306F /* QPDF_Array.cc */,
+				0AF946E3BE9C75C3ABB2045C /* QPDF_Dictionary.cc */,
+				FCD2825A9F2C348D1A983D09 /* QPDF_encryption.cc */,
+				934F9F18D9EC5E33F735DD01 /* QPDF_json.cc */,
+				59753BE1573263BAF20AB060 /* QPDF_linearization.cc */,
+				06BBF7B652486B7A4135760A /* QPDF_objects.cc */,
+				D4AE21F49D212F59BE465A30 /* QPDF_pages.cc */,
+				04BA390DF1D7F09EAD94D403 /* QPDF_Stream.cc */,
+				F43A8FCC6483AB815C3A1393 /* QPDF_String.cc */,
+				98CBC43C320D6E67E18F4020 /* qpdf-c.cc */,
+				CF93E8FFD6BB949DAC81FC8A /* QPDF.cc */,
+				1459BC5D61F6B19A231051E2 /* QPDFAcroFormDocumentHelper.cc */,
+				9EAF6E0009AD8A1AB7D49640 /* QPDFAnnotationObjectHelper.cc */,
+				920778684655BFC1B3B575EA /* QPDFArgParser.cc */,
+				9E3373146ACFB958DF28B033 /* QPDFCrypto_native.cc */,
+				A269CF0CB2450C56040F3D32 /* QPDFCryptoProvider.cc */,
+				7DC58A954FE3558BE4FEFAEE /* QPDFDocumentHelper.cc */,
+				DD18A87BE012F429D01F75C1 /* QPDFEFStreamObjectHelper.cc */,
+				6830F18C39790A2B7E301ECD /* QPDFEmbeddedFileDocumentHelper.cc */,
+				529CACA78C9A556D4184DC83 /* QPDFExc.cc */,
+				3182CED5655B44E475647A91 /* QPDFFileSpecObjectHelper.cc */,
+				89198E2328FB4B2ED0ADF151 /* QPDFFormFieldObjectHelper.cc */,
+				BD2973D98AC72603AAB4D9CF /* QPDFJob_argv.cc */,
+				9A13E251D571B3BDAC06F310 /* QPDFJob_config.cc */,
+				57F42E9D6DFE6E32BA4B22E8 /* QPDFJob_json.cc */,
+				50B0430EA5657A7F420D4299 /* qpdfjob-c.cc */,
+				CF1910609D85C19B12731AA6 /* QPDFJob.cc */,
+				1257F76D921058EB2D1355FB /* qpdflogger-c.cc */,
+				579BC1E7DFFF34B3554601BC /* QPDFLogger.cc */,
+				1AF253CF958C9D143A652A7E /* QPDFMatrix.cc */,
+				39D047A131AEC32D1F287264 /* QPDFNameTreeObjectHelper.cc */,
+				026E81A2A030DC26CA227ED4 /* QPDFNumberTreeObjectHelper.cc */,
+				318218AA6DA8161D68EFF1C1 /* QPDFObject.cc */,
+				34234BC502EC4663D744C604 /* QPDFObjectHandle.cc */,
+				E87A0ACB3FB08BC59DFA89D6 /* QPDFObjectHelper.cc */,
+				45B867DB9F83A6637CC092C2 /* QPDFOutlineDocumentHelper.cc */,
+				AEDB0A200027F6494EA89495 /* QPDFOutlineObjectHelper.cc */,
+				09D5E670877787604409169A /* QPDFPageLabelDocumentHelper.cc */,
+				D5858554A09784D2F45D7552 /* QPDFPageObjectHelper.cc */,
+				0FE64CECDB5B305B03306771 /* QPDFParser.cc */,
+				2524177CE1C0CECB5EEC4F7E /* QPDFStreamFilter.cc */,
+				4F184C56B8F02F5EB9DC3636 /* QPDFSystemError.cc */,
+				93E94D668F483B9868B22FF7 /* QPDFTokenizer.cc */,
+				9F3E7282172A7700842D488C /* QPDFUsage.cc */,
+				33D31F1BEBB1FF2E785B051F /* QPDFWriter.cc */,
+				99FFB3DB0E32F740878F10DE /* QTC.cc */,
+				AF676780077B5776EB91A1D5 /* QUtil.cc */,
+				8D45D68E67CD406012559760 /* RC4_native.cc */,
+				DC8161AB6C4B13F12D9CEAFE /* RC4.cc */,
+				A8AC9C15631D14F509578C08 /* ResourceFinder.cc */,
+				595A6D4C78D1C3EBAAE29DD4 /* rijndael.cc */,
+				793445A2CA62EDF1C7181BCE /* SecureRandomDataProvider.cc */,
+				CA9BC585BEE8E16F4CF6C2B2 /* SF_FlateLzwDecode.cc */,
+				FB3DEF34A0B763D1548E205F /* SHA2_native.cc */,
+				78D9A4358168F2331A81FCF1 /* sha2.c */,
+				32330A2395548208174CAE7F /* sha2big.c */,
+				8D515FA20A51E1A6CD52CF8A /* qpdf */,
+				D27171555EB83CEA985840AD /* sph */,
+			);
+			name = libqpdf;
+			path = ThirdParty/qpdf/libqpdf;
+			sourceTree = "<group>";
+		};
+		3DDCECD04F8B72CA9A28D4F1 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				606E6E69C926CC43EC06D8E2 /* AppStore.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		4CF8AC94682E5308F9BB5EEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B59830B682BC7B0905630AD7 /* libQPDFiOSStatic.a */,
+				D9C10C0052ABAEEC013E4CED /* VmShellPDF-iOS.app */,
+				8AE7C8953692AC8EB6AB001C /* VmShellPDF-iOSTests.xctest */,
+				928C1931A912BFEB0E5BF189 /* VmShellPDF-macOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4EB7486847D212C35FD57D86 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				24E9EA559FB85D7AF9174EC7 /* CMakeLists.txt */,
+				F190A81FA256A87046326312 /* qpdf */,
+			);
+			name = include;
+			path = ThirdParty/qpdf/include;
+			sourceTree = "<group>";
+		};
+		8D515FA20A51E1A6CD52CF8A /* qpdf */ = {
+			isa = PBXGroup;
+			children = (
+				1FD23020279E7527ADDFE3C7 /* AcroForm.hh */,
+				9A9C147E45C8B80E82C70B60 /* AES_PDF_native.hh */,
+				EDE282335F01D69F6506E87C /* assert_debug.h */,
+				B09028B88CABC627BD36CB45 /* assert_test.h */,
+				F3A255512BB29DEFE91E18E1 /* auto_job_completion_bash.hh */,
+				FA7B8AD1094FA3758BDA6EE0 /* auto_job_completion_zsh.hh */,
+				FE8C0C14D705272D7F39EDC1 /* auto_job_decl.hh */,
+				E809227ED80CB87F9145C225 /* auto_job_help.hh */,
+				ED3C25D98CD5D9E93481407E /* auto_job_init.hh */,
+				5F03A68DF22A50D0D1942415 /* auto_job_json_decl.hh */,
+				1FFC74898376A31C7FC3070D /* auto_job_json_init.hh */,
+				96FB147006F0CD1B391AA3A1 /* auto_job_schema.hh */,
+				3C48CA462F5CBA9AE5A88ED7 /* bits_functions.hh */,
+				B4D02A7C89811306C1FA100B /* BitStream.hh */,
+				CC058662168858AA60FDFA29 /* BitWriter.hh */,
+				D5A2A105BE2DA9B40A12208A /* ContentNormalizer.hh */,
+				274570CD4F463C9B3E4F9676 /* CryptoRandomDataProvider.hh */,
+				B4C61F913BD556E1B81AA8B8 /* global_private.hh */,
+				D6AA7250AE8198F7440FFB70 /* InputSource_private.hh */,
+				7374D9E92D507297295E785D /* InsecureRandomDataProvider.hh */,
+				D59846D14AC51263F8A8CA31 /* JSON_writer.hh */,
+				655B564AE5023364EDCAF3C2 /* JSONHandler.hh */,
+				40653F8AF89F775A8DAA23F3 /* MD5_native.hh */,
+				9EC15B85203810755C566D43 /* MD5.hh */,
+				BBE46BE580AF6C092CC2289B /* NNTree.hh */,
+				654BF8161607544AAD56A7BF /* ObjTable.hh */,
+				801D4CEF96A74C7FA269AAB5 /* OffsetInputSource.hh */,
+				3B7E9E87FB5218BC4EE3742F /* Pipeline_private.hh */,
+				1316E0A67CD4BD586C86C1A9 /* Pl_AES_PDF.hh */,
+				D1FB62628F85CDAE0E0B9A3C /* Pl_ASCII85Decoder.hh */,
+				C099BB6EA409248464C0829B /* Pl_ASCIIHexDecoder.hh */,
+				36479F8279C83B763C7BD863 /* Pl_Base64.hh */,
+				38B73B68903629B33D1DF469 /* Pl_LZWDecoder.hh */,
+				53B369CF6A48FAE1CE6882ED /* Pl_MD5.hh */,
+				861A2444766717E995D3F56F /* Pl_PNGFilter.hh */,
+				0113FF97AD4A67E91DF9E128 /* Pl_RC4.hh */,
+				852D533BCF5ED679162AF13F /* Pl_SHA2.hh */,
+				F21EBFCC4EEC642273741F87 /* Pl_TIFFPredictor.hh */,
+				2E8186DA9EE9E5D8F3073184 /* QPDF_Name.hh */,
+				A1BF6B6444F4BC393F8AB86D /* QPDF_private.hh */,
+				0EB6722290E47941434D3392 /* qpdf-c_impl.hh */,
+				B7ECD71288BC6B594D99D3C2 /* qpdf-config.h.in */,
+				A62AD05162D4B80AD9059DFC /* QPDFArgParser.hh */,
+				8C7DA2BDAA15A3B66DB5F907 /* QPDFCrypto_gnutls.hh */,
+				39AF1157D5D22A03EF4D06B7 /* QPDFCrypto_native.hh */,
+				BD0689732DA231BB0D85A6A0 /* QPDFCrypto_openssl.hh */,
+				838F1A8929041F7A8DBFB4A4 /* QPDFJob_private.hh */,
+				247F407A34C89A99AB64DF4E /* qpdflogger-c_impl.hh */,
+				7BF8256FA44E324E192C670D /* QPDFObject_private.hh */,
+				9D1A5055718DC47661F17A6B /* QPDFObjectHandle_private.hh */,
+				6E5A44BA02814FB79B0444C8 /* QPDFParser.hh */,
+				B16E2950EDD43422F6FE7699 /* QPDFTokenizer_private.hh */,
+				D08B56A28233CB9CE22612DF /* QPDFWriter_private.hh */,
+				44A805E97BD9F38A22B601D0 /* RC4_native.hh */,
+				9BB8ADCE431CFFF33C2331DD /* RC4.hh */,
+				43F23624084FF1B1F3DA36A3 /* ResourceFinder.hh */,
+				AD5FD96E3C60C6955FD0627F /* rijndael.h */,
+				408A09C718A7BB1FFA507ABB /* SecureRandomDataProvider.hh */,
+				8D7E0B8BD372C19006691E9F /* SF_ASCII85Decode.hh */,
+				490BE71C04153C08303C5123 /* SF_ASCIIHexDecode.hh */,
+				32F91CB8638764D92D45CE8B /* SF_DCTDecode.hh */,
+				5B7D52CEED20431E336185BA /* SF_FlateLzwDecode.hh */,
+				50762E488E4E08A2EFF1570B /* SF_RunLengthDecode.hh */,
+				8F4AC24F3E6BA99ADA2D4BC6 /* SHA2_native.hh */,
+				22240577C595C1E01BF5C2C1 /* Util.hh */,
+			);
+			path = qpdf;
+			sourceTree = "<group>";
+		};
+		999F4EEE66778CE188B0CDCB /* VmShellPDFiOSTests */ = {
+			isa = PBXGroup;
+			children = (
+				3C07928B709EF024DE3503B2 /* IOSNativeConversionSmokeTests.swift */,
+			);
+			name = VmShellPDFiOSTests;
+			path = Tests/VmShellPDFiOSTests;
+			sourceTree = "<group>";
+		};
+		9FC02E05E490E5E3B8E2E818 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0051A55D2E01A4C4CD75DFF6 /* Assets.xcassets */,
+				F0C41C9D2F839E04CD1FE820 /* AppIcon.icns */,
+				88CE85A2BA69D3B25715E67F /* AppIconSource.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A3DF87876DC32C1A919434F8 /* qpdf */ = {
+			isa = PBXGroup;
+			children = (
+				4641031BF78FCF0B899BA706 /* qpdf-config.h */,
+			);
+			path = qpdf;
+			sourceTree = "<group>";
+		};
+		B33E6AB0CD0B221D41487F64 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				9AB9B6578F6DAA2591662269 /* CoreXLSX */,
+				019FCCC4A192A78820B63294 /* CryptoOffice */,
+				3E978F44D3E246BA2D62B1A1 /* PDFium */,
+				28178EFD22CE6634E7C82298 /* SwiftDocX */,
+				880B0F1EF24424EF3CD51423 /* xlsxwriter.swift */,
+				509DAC4D7B6D77D6212C1E45 /* XMLCoder */,
+				99B6339936770E3A27F899C4 /* ZIPFoundation */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		BEF67872DD43DB03A70E06D9 = {
+			isa = PBXGroup;
+			children = (
+				3DDCECD04F8B72CA9A28D4F1 /* Config */,
+				F88D0A1D8ACB84DC742295F8 /* include */,
+				4EB7486847D212C35FD57D86 /* include */,
+				35D26BAF920C9953F101DC73 /* libqpdf */,
+				B33E6AB0CD0B221D41487F64 /* Packages */,
+				2F076D8F25ECD0CC5727FA7C /* VmShellPDF */,
+				2A3755E1A687330B1E2DDCD4 /* VmShellPDFiOS */,
+				999F4EEE66778CE188B0CDCB /* VmShellPDFiOSTests */,
+				4CF8AC94682E5308F9BB5EEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D27171555EB83CEA985840AD /* sph */ = {
+			isa = PBXGroup;
+			children = (
+				0B315C365DE478249C0643C0 /* sph_sha2.h */,
+				695459E181079ACCDE5F02BA /* sph_types.h */,
+			);
+			path = sph;
+			sourceTree = "<group>";
+		};
+		D48FEFB7BD26EA610D3F8BF1 /* NativeBridge */ = {
+			isa = PBXGroup;
+			children = (
+				278B0C7E7F3D18902B6AC581 /* VMSPDFiumBridge.h */,
+				18FA87CFD6139E67D89258A1 /* VMSPDFiumBridge.m */,
+				E31620BAB9971A6B8368925A /* VMSQPDFBridge.h */,
+				25451E78A7B403400DD19665 /* VMSQPDFBridge.mm */,
+			);
+			path = NativeBridge;
+			sourceTree = "<group>";
+		};
+		F190A81FA256A87046326312 /* qpdf */ = {
+			isa = PBXGroup;
+			children = (
+				F136509DC45FD794D955A804 /* auto_job_c_att.hh */,
+				34E820A01E52A41E88070D2C /* auto_job_c_copy_att.hh */,
+				C98388591AD314A739E788CE /* auto_job_c_enc.hh */,
+				32EB142F10E30DDEA1F50AAF /* auto_job_c_global.hh */,
+				CE65C93034510FF48D015696 /* auto_job_c_limits.hh */,
+				9C34C0A946BF506221C4CC23 /* auto_job_c_main.hh */,
+				710313621C820824DDCFD74C /* auto_job_c_pages.hh */,
+				88EE756866A18CF95FE18E2E /* auto_job_c_set_page_labels.hh */,
+				CDFC43DA81C3F39845355DA0 /* auto_job_c_uo.hh */,
+				C13F93435525ED083C0ADA52 /* Buffer.hh */,
+				7695F7A9BEC158594DB272C7 /* BufferInputSource.hh */,
+				D55848AA9E4FA30BD1FA13FF /* ClosedFileInputSource.hh */,
+				41ED5DC086241B4E53A77B51 /* Constants.h */,
+				C11B0FF79DC857333A8444A6 /* DLL.h */,
+				81C0B1833C1C176B0FBD1F4F /* FileInputSource.hh */,
+				16A23D9E9FEADA5540FF4FCA /* global.hh */,
+				786DA73F0D76880958636C5A /* InputSource.hh */,
+				CBB13D8C0F0F935745155830 /* JSON.hh */,
+				6D3EB4B9E3D7924668777754 /* ObjectHandle.hh */,
+				49769BEDC2E3F5C516A50342 /* PDFVersion.hh */,
+				F74B569F19842723F38237CB /* Pipeline.hh */,
+				79E09A46EB72FF4BCDA5B5B3 /* Pl_Buffer.hh */,
+				6ECD135BB81AB7D07060651C /* Pl_Concatenate.hh */,
+				B9C89389C1A7E688A05B9DE7 /* Pl_Count.hh */,
+				EEDD9E59F35FF4DE337B23A9 /* Pl_DCT.hh */,
+				2919E24844230DC4C499C9DB /* Pl_Discard.hh */,
+				5060D2B356B55BF7F3A37E8E /* Pl_Flate.hh */,
+				CC203A32950D78F700B1989B /* Pl_Function.hh */,
+				BD4EE07FAC8DFEF92C3116E2 /* Pl_OStream.hh */,
+				E5F7EF0C0408F5A45BD36904 /* Pl_QPDFTokenizer.hh */,
+				B61E58C6A464912106C00DB1 /* Pl_RunLength.hh */,
+				13845428F7DBBFF94EF6085E /* Pl_StdioFile.hh */,
+				DEA7D70B1D19B9B5B4A006DB /* Pl_String.hh */,
+				9255449EDF732C97494DFDD6 /* PointerHolder.hh */,
+				484E146338608A089E26FAC8 /* QIntC.hh */,
+				3B95A8C5071D2B822B6BD2AC /* qpdf-c.h */,
+				885774D546132C0E56606AB3 /* QPDF.hh */,
+				B661EA7F4A50D1EEBDB14503 /* QPDFAcroFormDocumentHelper.hh */,
+				E4FBA87A5EC48E243EB3D52F /* QPDFAnnotationObjectHelper.hh */,
+				9C2A8C8336D267DB41FF6EA0 /* QPDFCryptoImpl.hh */,
+				B5D4522C17CC8C3806F465D8 /* QPDFCryptoProvider.hh */,
+				7B8074B9E4C3FA0BDA03D03B /* QPDFDocumentHelper.hh */,
+				216D5EE08DC3FF69CCD1C4A6 /* QPDFEFStreamObjectHelper.hh */,
+				8EC3D301685518BC3E09986B /* QPDFEmbeddedFileDocumentHelper.hh */,
+				FB747FBEF28390B7B38F2622 /* QPDFExc.hh */,
+				A7F8FC459CC9BAC1C57AA8A9 /* QPDFFileSpecObjectHelper.hh */,
+				AE4AFBC6D74833C58ABF98CD /* QPDFFormFieldObjectHelper.hh */,
+				77FFDDF3511EE2985B97D508 /* qpdfjob-c.h */,
+				A331D5C9A5D2E9C662FB3799 /* QPDFJob.hh */,
+				7FEB41573158A77BCB29391C /* qpdflogger-c.h */,
+				5FFC43615DBEFA5B7C898692 /* QPDFLogger.hh */,
+				6A595EA4636F04F8A6867E4B /* QPDFMatrix.hh */,
+				DD12E976C0AD7484AF5DCCB4 /* QPDFNameTreeObjectHelper.hh */,
+				BBA168F3FD711CDA0BC608EF /* QPDFNumberTreeObjectHelper.hh */,
+				DD6570546472041224AD8580 /* QPDFObject.hh */,
+				BCDD4D704314DC6F1E955DF8 /* QPDFObjectHandle.hh */,
+				E08D0645ABA5E114B6246961 /* QPDFObjectHelper.hh */,
+				C0A903A2BC2387DEA1FB879E /* QPDFObjGen.hh */,
+				98A02F1563EF4CB0C907B64B /* QPDFOutlineDocumentHelper.hh */,
+				A1B34C5B475241C0F74E7487 /* QPDFOutlineObjectHelper.hh */,
+				7CCF4C662198939319A41E5E /* QPDFPageDocumentHelper.hh */,
+				A677D1D6154DBAF346471C6A /* QPDFPageLabelDocumentHelper.hh */,
+				AE115E24969AD5CE9792B6B8 /* QPDFPageObjectHelper.hh */,
+				A37C2BB967CB2FD07559AEE3 /* QPDFStreamFilter.hh */,
+				381FB260D7C1215A19F83C46 /* QPDFSystemError.hh */,
+				F329802B47A70EE10A5917DB /* QPDFTokenizer.hh */,
+				7AD93F2E2694D4657C3EF958 /* QPDFUsage.hh */,
+				10CDB905961B75C0F722CB13 /* QPDFWriter.hh */,
+				F94A4F75B07453BF36DC130D /* QPDFXRefEntry.hh */,
+				4C676E90458C83E6BC22B094 /* QTC.hh */,
+				54FC87002719F41A955231EB /* QUtil.hh */,
+				D1350812908377AE26860922 /* RandomDataProvider.hh */,
+				7A97E5891EE06C62645AE2B3 /* Types.h */,
+			);
+			path = qpdf;
+			sourceTree = "<group>";
+		};
+		F88D0A1D8ACB84DC742295F8 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				A3DF87876DC32C1A919434F8 /* qpdf */,
+			);
+			name = include;
+			path = "ThirdParty/qpdf-ios-shim/include";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1030FA01CC3DCEB48F599187 /* VmShellPDF-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EF3680275B02ABF101E18FB2 /* Build configuration list for PBXNativeTarget "VmShellPDF-iOS" */;
+			buildPhases = (
+				09D306AAA8731EEE6A2315B9 /* Sources */,
+				D9221FCD3248BA7FEBC5DEAB /* Frameworks */,
+				0051A55C2E01A4C4CD75DFF6 /* Resources */,
+				12E37D953F16A846809CB7C5 /* Copy iOS Runtime Manifest */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC27117CA0071312F05AF60D /* PBXTargetDependency */,
+			);
+			name = "VmShellPDF-iOS";
+			packageProductDependencies = (
+				17672DD23EC2C01664138F16 /* ZIPFoundation */,
+				A31B4E5CF920C1BCD92B07A6 /* XMLCoder */,
+				7B43B358F78ACF2261744678 /* CoreXLSX */,
+				8DE097D8CDEBE783EE1B1CDD /* CryptoOffice */,
+				57A03BABAAE2F4381A7D3DF7 /* SwiftDocX */,
+				6ADBF8644B42AC82D41604F7 /* xlsxwriter */,
+			);
+			productName = "VmShellPDF-iOS";
+			productReference = D9C10C0052ABAEEC013E4CED /* VmShellPDF-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8E89794251B65B3124A00C17 /* VmShellPDF-iOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1CF2FADC5F43BBA73FC3304 /* Build configuration list for PBXNativeTarget "VmShellPDF-iOSTests" */;
+			buildPhases = (
+				CC97B1D3EC39CC24D6FF5020 /* Sources */,
+				B1A5A98D4C164BD0921C0E27 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6699AB5A28FC13F38B5BE1D /* PBXTargetDependency */,
+			);
+			name = "VmShellPDF-iOSTests";
+			packageProductDependencies = (
+				D03AEC962409253092963D7C /* ZIPFoundation */,
+				C499D16B45EB4E89E86EAF41 /* XMLCoder */,
+				FE39F630147A2C09AF981319 /* CoreXLSX */,
+				3BF9BE7170CA2CB4CAC0F3BB /* CryptoOffice */,
+				4013C7C2C10F6BFA0E0E16D0 /* SwiftDocX */,
+				6EAB3DDF5875210AFC75B8AD /* xlsxwriter */,
+			);
+			productName = "VmShellPDF-iOSTests";
+			productReference = 8AE7C8953692AC8EB6AB001C /* VmShellPDF-iOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AED18DBD0B16E863E71BB69D /* QPDFiOSStatic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45453B0D2F4970FD43A1C6ED /* Build configuration list for PBXNativeTarget "QPDFiOSStatic" */;
+			buildPhases = (
+				36872A8C49D898764631BC41 /* CopyFiles */,
+				FD0B7E51A447CC2413EB2A69 /* Sources */,
+				AE5B9F31F3D60E3708F9CA2F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QPDFiOSStatic;
+			packageProductDependencies = (
+			);
+			productName = QPDFiOSStatic;
+			productReference = B59830B682BC7B0905630AD7 /* libQPDFiOSStatic.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		CF4C5B86B6FB77750BE4289A /* VmShellPDF-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C4B237DE8B7E2CFD0240B7F /* Build configuration list for PBXNativeTarget "VmShellPDF-macOS" */;
+			buildPhases = (
+				431055C9EC26CC9DB33A91B1 /* Sources */,
+				F941E87334F35379A5ED3B51 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "VmShellPDF-macOS";
+			packageProductDependencies = (
+			);
+			productName = "VmShellPDF-macOS";
+			productReference = 928C1931A912BFEB0E5BF189 /* VmShellPDF-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5506FBD45E7FBC6893BEA9D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1030FA01CC3DCEB48F599187 = {
+						DevelopmentTeam = K3D46J3PCK;
+						ProvisioningStyle = Automatic;
+					};
+					8E89794251B65B3124A00C17 = {
+						DevelopmentTeam = K3D46J3PCK;
+						ProvisioningStyle = Automatic;
+					};
+					AED18DBD0B16E863E71BB69D = {
+						DevelopmentTeam = K3D46J3PCK;
+						ProvisioningStyle = Automatic;
+					};
+					CF4C5B86B6FB77750BE4289A = {
+						DevelopmentTeam = K3D46J3PCK;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7050C87339CCFFB70478FB6E /* Build configuration list for PBXProject "VmShellPDF" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BEF67872DD43DB03A70E06D9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				09E5BC9692A61B4A25892B71 /* XCLocalSwiftPackageReference "ThirdParty/CoreXLSX" */,
+				54F864118A1136C46BFA21AA /* XCLocalSwiftPackageReference "ThirdParty/CryptoOffice" */,
+				37C4B46EC2F00F86127009B7 /* XCLocalSwiftPackageReference "ThirdParty/PDFium" */,
+				2F539E324244022062448636 /* XCLocalSwiftPackageReference "ThirdParty/SwiftDocX" */,
+				2DFCB05BB46EA2633485BC57 /* XCLocalSwiftPackageReference "ThirdParty/XMLCoder" */,
+				935DB005AE09F47446FA05B7 /* XCLocalSwiftPackageReference "ThirdParty/ZIPFoundation" */,
+				34C101EA2D4F18DFDCAC67F8 /* XCLocalSwiftPackageReference "ThirdParty/xlsxwriter.swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4CF8AC94682E5308F9BB5EEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AED18DBD0B16E863E71BB69D /* QPDFiOSStatic */,
+				1030FA01CC3DCEB48F599187 /* VmShellPDF-iOS */,
+				8E89794251B65B3124A00C17 /* VmShellPDF-iOSTests */,
+				CF4C5B86B6FB77750BE4289A /* VmShellPDF-macOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0051A55C2E01A4C4CD75DFF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0051A55E2E01A4C4CD75DFF6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE5B9F31F3D60E3708F9CA2F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67C4AECB7FCE555491AF12A4 /* CMakeLists.txt in Resources */,
+				BA6A9A978B51682D18C9F682 /* qpdf-config.h.in in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F941E87334F35379A5ED3B51 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D41994846B657A3BE344709B /* AppIcon.icns in Resources */,
+				DC688667FC8B6AB716204DC7 /* AppIconSource.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		12E37D953F16A846809CB7C5 /* Copy iOS Runtime Manifest */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy iOS Runtime Manifest";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nRUNTIME_SRC=\"$PROJECT_DIR/Resources/IOSRuntime\"\nRUNTIME_DST=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/IOSRuntime\"\nICON_SRC=\"$PROJECT_DIR/Resources/Assets.xcassets/AppIcon.appiconset\"\nICON_DST=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH\"\nrm -rf \"$RUNTIME_DST\"\nmkdir -p \"$RUNTIME_DST\"\n/usr/bin/rsync -a --exclude '.DS_Store' \"$RUNTIME_SRC/\" \"$RUNTIME_DST/\"\n/usr/bin/rsync -a --include 'Icon-*.png' --exclude '*' \"$ICON_SRC/\" \"$ICON_DST/\"\n/bin/cp \"$PROJECT_DIR/Resources/Assets.xcassets/AppLogo.imageset/AppLogo.png\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/AppLogo.png\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		09D306AAA8731EEE6A2315B9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9504197A3953429BAC93F79A /* IOSLocalDocumentEngine.swift in Sources */,
+				CE60B276DAABE0C46939808E /* PDFiumBootstrap.swift in Sources */,
+				DBEBD8BBC0A88C98E1736416 /* VMSPDFiumBridge.m in Sources */,
+				6A95425E1E2B1368FD546290 /* VMSQPDFBridge.mm in Sources */,
+				105975755133578054BBC32C /* VmShellPDFiOSApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		431055C9EC26CC9DB33A91B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D37919D2037A94A7CF4B3390 /* AboutView.swift in Sources */,
+				2D6FAEE5091860DAF7FA3123 /* AppShortcuts.swift in Sources */,
+				EC617FC13AEC8C5681B0200B /* BatchConversionService.swift in Sources */,
+				2CCEBD8D8203D517D5892743 /* ContentView.swift in Sources */,
+				BAEC20F175E9C9DE0C9F722D /* DesignSystem.swift in Sources */,
+				1015E8F6B78153E3A7307897 /* DocumentStore.swift in Sources */,
+				47E1B4B7E7AF273F84B4C29A /* EngineRegistry.swift in Sources */,
+				005191682E01A4C4CD75DFF6 /* Localization.swift in Sources */,
+				F8872AB33D9C27A02B20335E /* PDFModels.swift in Sources */,
+				C6F32B76EC77950437ADE4EE /* PDFOperations.swift in Sources */,
+				E9D51634C6650959C6258E08 /* ProfessionalPDFService.swift in Sources */,
+				97D539078E04758C96EBF98E /* ProfessionalToolViews.swift in Sources */,
+				B45DA949B89D1F0834217CE8 /* Settings.swift in Sources */,
+				35CEA0856578BBC0731A2604 /* SettingsView.swift in Sources */,
+				21387F810120B79D794095F6 /* StorageManager.swift in Sources */,
+				3FC793BDFD65944243EEF05E /* ToolViews.swift in Sources */,
+				6561C10779337319EC1A097D /* UniversalConversionService.swift in Sources */,
+				C56A7EAC775446834E072012 /* VmShellPDFApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC97B1D3EC39CC24D6FF5020 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02D671052F0E91DF29615DF7 /* IOSNativeConversionSmokeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD0B7E51A447CC2413EB2A69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60D7C935F88FF4A4E7422B4F /* AES_PDF_native.cc in Sources */,
+				037E6D664AA4C83D55809100 /* BitStream.cc in Sources */,
+				EC4CED674EF8F14D3F451E7B /* BitWriter.cc in Sources */,
+				16B6636334235120D6A42247 /* Buffer.cc in Sources */,
+				21A89B8C2E8B5F10476419B9 /* BufferInputSource.cc in Sources */,
+				99940B21EA6DC5C3BD89048B /* ClosedFileInputSource.cc in Sources */,
+				E41BE7C0F2ACE15CAE68C734 /* ContentNormalizer.cc in Sources */,
+				EE142210C166C344E526E5F2 /* CryptoRandomDataProvider.cc in Sources */,
+				6861EFE9924B32A5CB68E453 /* FileInputSource.cc in Sources */,
+				CD1531A0A810F323770CE7E5 /* InputSource.cc in Sources */,
+				7CDCF21922A567821E30CCA5 /* InsecureRandomDataProvider.cc in Sources */,
+				B2EE346A926F48D2977D4B9C /* JSON.cc in Sources */,
+				BFEEB056AB863A50EF2655F7 /* JSONHandler.cc in Sources */,
+				2239C70B44E03362DD221C5C /* MD5.cc in Sources */,
+				7214E8B8649E500C871E056F /* MD5_native.cc in Sources */,
+				090389AB69B27EB3647F8A4E /* NNTree.cc in Sources */,
+				6D19D8EC2FD10A1BDF284C6F /* OffsetInputSource.cc in Sources */,
+				409F2B6141D96E3DE4A33933 /* PDFVersion.cc in Sources */,
+				42FEF3DD32B46C902633A560 /* Pipeline.cc in Sources */,
+				52BC16907476A41936564A60 /* Pl_AES_PDF.cc in Sources */,
+				2849DC428CAFFA7F8CA8B563 /* Pl_ASCII85Decoder.cc in Sources */,
+				7CE5C5FA455B6D77AC82A166 /* Pl_ASCIIHexDecoder.cc in Sources */,
+				DB8FE03119801982600E6694 /* Pl_Base64.cc in Sources */,
+				02BC50397F54A06A38E6062B /* Pl_Buffer.cc in Sources */,
+				0CE6757D5CBEC7DAA108F925 /* Pl_Concatenate.cc in Sources */,
+				70D1FFD0F43EC5AFB1924650 /* Pl_Count.cc in Sources */,
+				CBCEA4078ECEF52664FB62D1 /* Pl_Discard.cc in Sources */,
+				FB2600A3C6FFF1595D99FC57 /* Pl_Flate.cc in Sources */,
+				4B0473747D301CEB5E473197 /* Pl_Function.cc in Sources */,
+				36A94926672FA08075B489D8 /* Pl_LZWDecoder.cc in Sources */,
+				454F4D028FEDDB40CCE703CF /* Pl_OStream.cc in Sources */,
+				00A2316F4956E9BFE632DA72 /* Pl_PNGFilter.cc in Sources */,
+				B5EC92395BBD1C81A443A694 /* Pl_QPDFTokenizer.cc in Sources */,
+				5CAED75175E2895077283018 /* Pl_RC4.cc in Sources */,
+				8199F4B651363AD5F56A7B7A /* Pl_RunLength.cc in Sources */,
+				D45913A9593EDEA350798220 /* Pl_SHA2.cc in Sources */,
+				1610EF6FD5AA74EA7086C805 /* Pl_StdioFile.cc in Sources */,
+				FCD5E4FA3D48D691AD9E7B69 /* Pl_String.cc in Sources */,
+				2D8BB70C4C7F160D84A30969 /* Pl_TIFFPredictor.cc in Sources */,
+				279C7BE0D19676B3DB4AE338 /* QPDF.cc in Sources */,
+				AA32127A0B6CF429BCD9D72F /* QPDFAcroFormDocumentHelper.cc in Sources */,
+				6B352744C22F92DCBF1D1727 /* QPDFAnnotationObjectHelper.cc in Sources */,
+				D95EB94CA7B74BEC8802FCC9 /* QPDFArgParser.cc in Sources */,
+				3B5D4FC294661A9C2B8EDCC2 /* QPDFCryptoProvider.cc in Sources */,
+				F6FCA14EB7A2C9509C6F1127 /* QPDFCrypto_native.cc in Sources */,
+				42752C82886B2463E44D6A01 /* QPDFDocumentHelper.cc in Sources */,
+				EDAB702F885B05C0354E7EDA /* QPDFEFStreamObjectHelper.cc in Sources */,
+				71F8F5E116D66DDEF56C1E0A /* QPDFEmbeddedFileDocumentHelper.cc in Sources */,
+				E42CC68832F6C0798784FBF1 /* QPDFExc.cc in Sources */,
+				C7201BDFFC240078C2DF4BF0 /* QPDFFileSpecObjectHelper.cc in Sources */,
+				5605E92CA19E1D75B7CE1427 /* QPDFFormFieldObjectHelper.cc in Sources */,
+				843C277C93C4BE4732D283BC /* QPDFJob.cc in Sources */,
+				6FC52DF075257F08B8EBE4EE /* QPDFJob_argv.cc in Sources */,
+				BED2AF903995503EE44C6515 /* QPDFJob_config.cc in Sources */,
+				E60F46CD2E52827298A24D1C /* QPDFJob_json.cc in Sources */,
+				C244560A6C221A1403743E1A /* QPDFLogger.cc in Sources */,
+				38AE1F7EE3C0DE6BBE4F0999 /* QPDFMatrix.cc in Sources */,
+				45F979E66115897E1806606E /* QPDFNameTreeObjectHelper.cc in Sources */,
+				F384DAB630BF825EBC499026 /* QPDFNumberTreeObjectHelper.cc in Sources */,
+				416E5274280288E2DD488486 /* QPDFObject.cc in Sources */,
+				ACDE9EF4A7AEAC35793F7032 /* QPDFObjectHandle.cc in Sources */,
+				AC874737B5DB2C29E4FCBAA5 /* QPDFObjectHelper.cc in Sources */,
+				4EFBEF1EFE93E4E066E88A8F /* QPDFOutlineDocumentHelper.cc in Sources */,
+				B80D2BC012877CBC738220B9 /* QPDFOutlineObjectHelper.cc in Sources */,
+				D2E752DA896008886FDF18A6 /* QPDFPageLabelDocumentHelper.cc in Sources */,
+				68E78AFFD5E1B736CA589D39 /* QPDFPageObjectHelper.cc in Sources */,
+				E6A8A23F932D08EAE3F47BC0 /* QPDFParser.cc in Sources */,
+				8C362121C1A4EF14A4A935DA /* QPDFStreamFilter.cc in Sources */,
+				AAA1510EB5F9B53750C551C0 /* QPDFSystemError.cc in Sources */,
+				A128DEB4F28752796BA1AF71 /* QPDFTokenizer.cc in Sources */,
+				6B648AA588DD90FC52613FF2 /* QPDFUsage.cc in Sources */,
+				CFD733B517227F728BA78EA5 /* QPDFWriter.cc in Sources */,
+				32BFDA652E7D65628C1D5671 /* QPDF_Array.cc in Sources */,
+				4FF47D8762095AC6A7E959EF /* QPDF_Dictionary.cc in Sources */,
+				6E318660E3ECF12DA1424572 /* QPDF_Stream.cc in Sources */,
+				2DFDD859562EADBD31FFFED8 /* QPDF_String.cc in Sources */,
+				8D3E530F7CA482E2AB897C85 /* QPDF_encryption.cc in Sources */,
+				DF0B39C15FC180428533BF5B /* QPDF_json.cc in Sources */,
+				C8D2FA9284CE344CB015DDBD /* QPDF_linearization.cc in Sources */,
+				7EFD5E286A83060A330F9DEB /* QPDF_objects.cc in Sources */,
+				369B198400D558079520A85D /* QPDF_pages.cc in Sources */,
+				363EC0AE83E2CF3B92DA9573 /* QTC.cc in Sources */,
+				4182E77435C05D0C904F8E13 /* QUtil.cc in Sources */,
+				ABC262B0688857C86CFBF415 /* RC4.cc in Sources */,
+				A77E0EEC8EED754422851335 /* RC4_native.cc in Sources */,
+				D27B42214C44CE3E6A21E37A /* ResourceFinder.cc in Sources */,
+				DD61047A82A06DFA7C21E1D4 /* SF_FlateLzwDecode.cc in Sources */,
+				CBC3DA12463730D25630B598 /* SHA2_native.cc in Sources */,
+				339FCB737A8C27393784BEEA /* SecureRandomDataProvider.cc in Sources */,
+				D1A50338B3FF4A84DBBDC4AD /* global.cc in Sources */,
+				37D82B262875443957299039 /* qpdf-c.cc in Sources */,
+				BCC1B81E27CE8D96E7F1E592 /* qpdfjob-c.cc in Sources */,
+				607CCDDFFC44524FC685C2EB /* qpdflogger-c.cc in Sources */,
+				C41E7E79BBD1781261FB7918 /* rijndael.cc in Sources */,
+				914B08466AA9F51A7EF96DCE /* sha2.c in Sources */,
+				7E30EC2D1915ADC299DA0121 /* sha2big.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A6699AB5A28FC13F38B5BE1D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1030FA01CC3DCEB48F599187 /* VmShellPDF-iOS */;
+			targetProxy = 6DE5E8459360F27659290540 /* PBXContainerItemProxy */;
+		};
+		CC27117CA0071312F05AF60D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AED18DBD0B16E863E71BB69D /* QPDFiOSStatic */;
+			targetProxy = 55448ABEA77174B3D97A9EEE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2F361138FE56F8B006560B64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited) QPDF_DISABLE_JPEG=1 QPDF_NO_WCHAR_T=1";
+				HEADER_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf/libqpdf $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf.qpdf;
+				PRODUCT_NAME = QPDFiOSStatic;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		438B3D66283F75B6D6EDC4FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited) QPDF_DISABLE_JPEG=1 QPDF_NO_WCHAR_T=1";
+				HEADER_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf/libqpdf $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf.qpdf;
+				PRODUCT_NAME = QPDFiOSStatic;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		64209E07B286078663A457AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 606E6E69C926CC43EC06D8E2 /* AppStore.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_ENTITLEMENTS = "Config/VmShellPDF-iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				HEADER_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include";
+				INFOPLIST_FILE = "Config/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited) -lc++ -lz",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf;
+				PRODUCT_NAME = VmShellPDF;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/VmShellPDFiOS/VmShellPDFiOS-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		736A0F1ED51AA905D5794E0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = K3D46J3PCK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf;
+				PRODUCT_NAME = VmShellPDF;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		82265C9F1CBF36A27CD08D9B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 606E6E69C926CC43EC06D8E2 /* AppStore.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_CXX_LIBRARY = "libc++";
+				CODE_SIGN_ENTITLEMENTS = "Config/VmShellPDF-iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				HEADER_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include";
+				INFOPLIST_FILE = "Config/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited) -lc++ -lz",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf;
+				PRODUCT_NAME = VmShellPDF;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/VmShellPDFiOS/VmShellPDFiOS-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		89C7630D5AD02E0F5441C499 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = K3D46J3PCK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf;
+				PRODUCT_NAME = VmShellPDF;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C8940B2F2538DABB34A3135B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 606E6E69C926CC43EC06D8E2 /* AppStore.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Config/VmShellPDF-macOS.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Config/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf;
+				PRODUCT_NAME = VmShellPDF;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D4A5CA5237547B3B93F9A965 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LIBRARY = "libc++";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				OTHER_LDFLAGS = "$(inherited) -lc++ -lz";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf.tests;
+				PRODUCT_MODULE_NAME = VmShellPDFTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VmShellPDF.app/VmShellPDF";
+			};
+			name = Debug;
+		};
+		E0D6A92ACE35900C7BF2DCBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LIBRARY = "libc++";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				OTHER_LDFLAGS = "$(inherited) -lc++ -lz";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf.tests;
+				PRODUCT_MODULE_NAME = VmShellPDFTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VmShellPDF.app/VmShellPDF";
+			};
+			name = Release;
+		};
+		F2CB80B8CE424C6E9D38CD4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 606E6E69C926CC43EC06D8E2 /* AppStore.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Config/VmShellPDF-macOS.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Config/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vmshell.vmshellpdf;
+				PRODUCT_NAME = VmShellPDF;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2C4B237DE8B7E2CFD0240B7F /* Build configuration list for PBXNativeTarget "VmShellPDF-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8940B2F2538DABB34A3135B /* Debug */,
+				F2CB80B8CE424C6E9D38CD4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		45453B0D2F4970FD43A1C6ED /* Build configuration list for PBXNativeTarget "QPDFiOSStatic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				438B3D66283F75B6D6EDC4FD /* Debug */,
+				2F361138FE56F8B006560B64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7050C87339CCFFB70478FB6E /* Build configuration list for PBXProject "VmShellPDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89C7630D5AD02E0F5441C499 /* Debug */,
+				736A0F1ED51AA905D5794E0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EF3680275B02ABF101E18FB2 /* Build configuration list for PBXNativeTarget "VmShellPDF-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64209E07B286078663A457AF /* Debug */,
+				82265C9F1CBF36A27CD08D9B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1CF2FADC5F43BBA73FC3304 /* Build configuration list for PBXNativeTarget "VmShellPDF-iOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4A5CA5237547B3B93F9A965 /* Debug */,
+				E0D6A92ACE35900C7BF2DCBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		09E5BC9692A61B4A25892B71 /* XCLocalSwiftPackageReference "ThirdParty/CoreXLSX" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/CoreXLSX;
+		};
+		2DFCB05BB46EA2633485BC57 /* XCLocalSwiftPackageReference "ThirdParty/XMLCoder" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/XMLCoder;
+		};
+		2F539E324244022062448636 /* XCLocalSwiftPackageReference "ThirdParty/SwiftDocX" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/SwiftDocX;
+		};
+		34C101EA2D4F18DFDCAC67F8 /* XCLocalSwiftPackageReference "ThirdParty/xlsxwriter.swift" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/xlsxwriter.swift;
+		};
+		37C4B46EC2F00F86127009B7 /* XCLocalSwiftPackageReference "ThirdParty/PDFium" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/PDFium;
+		};
+		54F864118A1136C46BFA21AA /* XCLocalSwiftPackageReference "ThirdParty/CryptoOffice" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/CryptoOffice;
+		};
+		935DB005AE09F47446FA05B7 /* XCLocalSwiftPackageReference "ThirdParty/ZIPFoundation" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ThirdParty/ZIPFoundation;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		17672DD23EC2C01664138F16 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ZIPFoundation;
+		};
+		3BF9BE7170CA2CB4CAC0F3BB /* CryptoOffice */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CryptoOffice;
+		};
+		4013C7C2C10F6BFA0E0E16D0 /* SwiftDocX */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftDocX;
+		};
+		57A03BABAAE2F4381A7D3DF7 /* SwiftDocX */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftDocX;
+		};
+		6ADBF8644B42AC82D41604F7 /* xlsxwriter */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = xlsxwriter;
+		};
+		6EAB3DDF5875210AFC75B8AD /* xlsxwriter */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = xlsxwriter;
+		};
+		7B43B358F78ACF2261744678 /* CoreXLSX */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreXLSX;
+		};
+		8DE097D8CDEBE783EE1B1CDD /* CryptoOffice */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CryptoOffice;
+		};
+		A31B4E5CF920C1BCD92B07A6 /* XMLCoder */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = XMLCoder;
+		};
+		C499D16B45EB4E89E86EAF41 /* XMLCoder */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = XMLCoder;
+		};
+		D03AEC962409253092963D7C /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ZIPFoundation;
+		};
+		FE39F630147A2C09AF981319 /* CoreXLSX */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreXLSX;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F5506FBD45E7FBC6893BEA9D /* Project object */;
+}

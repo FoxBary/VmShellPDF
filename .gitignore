@@ -1,0 +1,10 @@
+.build/
+build/
+.codex/
+.venv/
+__pycache__/
+dist/
+work/
+.DS_Store
+*.xcuserstate
+*.xcuserdata/

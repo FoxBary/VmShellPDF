@@ -1,0 +1,48 @@
+{
+  "appName": "VmShellPDF",
+  "appleAppId": "6781792286",
+  "sku": "APP-VmShellPDF",
+  "bundleId": "com.vmshell.vmshellpdf",
+  "bundleIdReferenceName": "VmShellPDF-Office Document Conversion Professional",
+  "teamId": "K3D46J3PCK",
+  "appStoreConnectTeamPathId": "b54fd81f-1cdb-4547-8314-fc175d31f69a",
+  "primaryLocale": "en-US",
+  "subtitle": "",
+  "primaryCategory": null,
+  "secondaryCategory": null,
+  "distributionType": "APP_STORE",
+  "appStoreLegacyStatus": "AVAILABLE_FOR_SALE",
+  "storeUrl": "https://apps.apple.com/us/app/vmshellpdf/id6781792286",
+  "educationDiscountType": "DISCOUNTED",
+  "madeForKids": false,
+  "contentRightsDeclaration": null,
+  "appEncryptionDeclarationsCount": 0,
+  "usesNonExemptEncryption": false,
+  "appInfo": {
+    "id": "65ad3075-daec-499c-a317-13c9c56477a7",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "localizationId": "3572059b-d649-4ffb-b7ab-37c6aaec1f53"
+  },
+  "versions": [
+    {
+      "platform": "IOS",
+      "id": "c3a71563-6a82-4a64-8e4c-b63303911939",
+      "versionString": "1.0",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "reviewType": "APP_STORE",
+      "releaseType": "AFTER_APPROVAL",
+      "distributions": ["MARKETPLACE", "WEBSITE", "APP_STORE"],
+      "createdDate": "2026-06-18T11:11:35-07:00"
+    },
+    {
+      "platform": "MAC_OS",
+      "id": "1a15bee2-35fe-4b15-953c-c60414fdaba1",
+      "versionString": "1.0",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "reviewType": "APP_STORE",
+      "releaseType": "AFTER_APPROVAL",
+      "distributions": ["APP_STORE"],
+      "createdDate": "2026-06-18T11:11:35-07:00"
+    }
+  ]
+}

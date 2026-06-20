@@ -1,0 +1,175 @@
+name: VmShellPDF
+options:
+  bundleIdPrefix: com.vmshell
+  deploymentTarget:
+    macOS: "14.0"
+    iOS: "17.0"
+  developmentLanguage: en
+configs:
+  Debug: debug
+  Release: release
+settings:
+  base:
+    DEVELOPMENT_TEAM: K3D46J3PCK
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "2"
+    SWIFT_VERSION: "6.0"
+    PRODUCT_NAME: VmShellPDF
+    PRODUCT_BUNDLE_IDENTIFIER: com.vmshell.vmshellpdf
+packages:
+  ZIPFoundation:
+    path: ThirdParty/ZIPFoundation
+  XMLCoder:
+    path: ThirdParty/XMLCoder
+  CoreXLSX:
+    path: ThirdParty/CoreXLSX
+  CryptoOffice:
+    path: ThirdParty/CryptoOffice
+  SwiftDocX:
+    path: ThirdParty/SwiftDocX
+  xlsxwriter:
+    path: ThirdParty/xlsxwriter.swift
+  PDFium:
+    path: ThirdParty/PDFium
+targets:
+  VmShellPDF-macOS:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Sources/VmShellPDF
+    resources:
+      - path: Resources/Assets.xcassets
+      - path: Sources/VmShellPDF/Resources/AppIcon.icns
+    configFiles:
+      Debug: Config/AppStore.xcconfig
+      Release: Config/AppStore.xcconfig
+    settings:
+      base:
+        INFOPLIST_FILE: Config/Info-macOS.plist
+        CODE_SIGN_ENTITLEMENTS: Config/VmShellPDF-macOS.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.vmshell.vmshellpdf
+        PRODUCT_NAME: VmShellPDF
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+    scheme:
+      gatherCoverageData: false
+  VmShellPDF-iOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources/VmShellPDFiOS
+    dependencies:
+      - target: QPDFiOSStatic
+      - package: ZIPFoundation
+      - package: XMLCoder
+      - package: CoreXLSX
+      - package: CryptoOffice
+      - package: SwiftDocX
+      - package: xlsxwriter
+    resources:
+      - path: Resources/Assets.xcassets
+      - path: Resources/IOSRuntime
+        type: folder
+    configFiles:
+      Debug: Config/AppStore.xcconfig
+      Release: Config/AppStore.xcconfig
+    settings:
+      base:
+        INFOPLIST_FILE: Config/Info-iOS.plist
+        CODE_SIGN_ENTITLEMENTS: Config/VmShellPDF-iOS.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.vmshell.vmshellpdf
+        PRODUCT_NAME: VmShellPDF
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        CLANG_CXX_LIBRARY: "libc++"
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/VmShellPDFiOS/VmShellPDFiOS-Bridging-Header.h
+        HEADER_SEARCH_PATHS: "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include"
+        OTHER_LDFLAGS: "$(inherited) -lc++ -lz"
+    scheme:
+      gatherCoverageData: false
+    postBuildScripts:
+      - name: Copy iOS Runtime Manifest
+        script: |
+          set -e
+          RUNTIME_SRC="$PROJECT_DIR/Resources/IOSRuntime"
+          RUNTIME_DST="$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/IOSRuntime"
+          ICON_SRC="$PROJECT_DIR/Resources/Assets.xcassets/AppIcon.appiconset"
+          ICON_DST="$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH"
+          rm -rf "$RUNTIME_DST"
+          mkdir -p "$RUNTIME_DST"
+          /usr/bin/rsync -a --exclude '.DS_Store' "$RUNTIME_SRC/" "$RUNTIME_DST/"
+          /usr/bin/rsync -a --include 'Icon-*.png' --exclude '*' "$ICON_SRC/" "$ICON_DST/"
+          /bin/cp "$PROJECT_DIR/Resources/Assets.xcassets/AppLogo.imageset/AppLogo.png" "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/AppLogo.png"
+  VmShellPDF-iOSTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Tests/VmShellPDFiOSTests
+    dependencies:
+      - target: VmShellPDF-iOS
+      - package: ZIPFoundation
+      - package: XMLCoder
+      - package: CoreXLSX
+      - package: CryptoOffice
+      - package: SwiftDocX
+      - package: xlsxwriter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vmshell.vmshellpdf.tests
+        PRODUCT_MODULE_NAME: VmShellPDFTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/VmShellPDF.app/VmShellPDF"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"
+        CLANG_CXX_LIBRARY: "libc++"
+        HEADER_SEARCH_PATHS: "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include"
+        OTHER_LDFLAGS: "$(inherited) -lc++ -lz"
+  QPDFiOSStatic:
+    type: library.static
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: ThirdParty/qpdf/libqpdf
+        excludes:
+          - Pl_DCT.cc
+          - CMakeLists.txt
+          - QPDFCrypto_openssl.cc
+          - QPDFCrypto_gnutls.cc
+          - sph/md_helper.c
+      - path: ThirdParty/qpdf/include
+      - path: ThirdParty/qpdf-ios-shim/include
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vmshell.vmshellpdf.qpdf
+        PRODUCT_NAME: QPDFiOSStatic
+        CLANG_CXX_LANGUAGE_STANDARD: "gnu++20"
+        CLANG_CXX_LIBRARY: "libc++"
+        HEADER_SEARCH_PATHS: "$(inherited) $(PROJECT_DIR)/ThirdParty/qpdf/include $(PROJECT_DIR)/ThirdParty/qpdf/libqpdf $(PROJECT_DIR)/ThirdParty/qpdf-ios-shim/include"
+        GCC_PREPROCESSOR_DEFINITIONS: "$(inherited) QPDF_DISABLE_JPEG=1 QPDF_NO_WCHAR_T=1"
+schemes:
+  VmShellPDF-macOS:
+    build:
+      targets:
+        VmShellPDF-macOS: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  VmShellPDF-iOS:
+    build:
+      targets:
+        VmShellPDF-iOS: all
+    test:
+      config: Debug
+      targets:
+        - name: VmShellPDF-iOSTests
+    run:
+      config: Debug
+    archive:
+      config: Release
